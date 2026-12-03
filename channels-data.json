@@ -1,22 +1,36 @@
 {
- "updatedAt": "2026-12-02T13:28:32.083952+00:00",
+ "updatedAt": "2026-12-03T13:28:44.403362+00:00",
  "channels": {
   "UC0muN9k-ye9io1iKFdYXK6A": {
    "name": "Cinematic Realms",
    "videos": [
     {
+     "title": "Mr Bean Got CUT IN LINE… Then MISSED His Bus! 😱 | Classic Mr Bean",
+     "link": "https://www.youtube.com/shorts/9kCLMI0H83M",
+     "published": "2026-12-03T08:56:50+00:00",
+     "thumb": "https://i2.ytimg.com/vi/9kCLMI0H83M/hqdefault.jpg",
+     "views": 3
+    },
+    {
+     "title": "Bennington Triangle Disappearances: 5 People Vanished",
+     "link": "https://www.youtube.com/shorts/uIhNteXezDo",
+     "published": "2026-12-02T14:01:38+00:00",
+     "thumb": "https://i2.ytimg.com/vi/uIhNteXezDo/hqdefault.jpg",
+     "views": 3
+    },
+    {
      "title": "Mr Bean FELL ASLEEP In Church! 😴 | Classic Mr Bean",
      "link": "https://www.youtube.com/shorts/KBaXkiSVW6M",
      "published": "2026-12-01T22:03:36+00:00",
      "thumb": "https://i4.ytimg.com/vi/KBaXkiSVW6M/hqdefault.jpg",
-     "views": 21
+     "views": 45
     },
     {
      "title": "Chaplin Got LOCKED In With A REAL LION?! 😱 | The Circus (1928)",
      "link": "https://www.youtube.com/shorts/L1bEdKUcJt0",
      "published": "2026-12-01T19:01:07+00:00",
      "thumb": "https://i1.ytimg.com/vi/L1bEdKUcJt0/hqdefault.jpg",
-     "views": 3
+     "views": 14
     },
     {
      "title": "MrBeast's $100,000,000 Ferrari Is the FIRST One Ever?! 😱",
@@ -37,35 +51,28 @@
      "link": "https://www.youtube.com/shorts/S32FGR1KnCQ",
      "published": "2026-12-01T11:01:18+00:00",
      "thumb": "https://i4.ytimg.com/vi/S32FGR1KnCQ/hqdefault.jpg",
-     "views": 120
+     "views": 197
     },
     {
      "title": "They DROVE Off a Bridge Into the River! 😱 | Fast Five (2011)",
      "link": "https://www.youtube.com/shorts/v0XbDMTQM2A",
      "published": "2026-11-30T04:37:55+00:00",
      "thumb": "https://i3.ytimg.com/vi/v0XbDMTQM2A/hqdefault.jpg",
-     "views": 348
-    },
-    {
-     "title": "Chaplin Made BREAD ROLLS DANCE?! 😱 | The Gold Rush (1925)",
-     "link": "https://www.youtube.com/shorts/I2GRNtGEMNc",
-     "published": "2026-11-29T21:21:44+00:00",
-     "thumb": "https://i2.ytimg.com/vi/I2GRNtGEMNc/hqdefault.jpg",
-     "views": 27
-    },
-    {
-     "title": "MrBeast's $100,000,000 House Has a T-REX?! 😱",
-     "link": "https://www.youtube.com/shorts/zGc34BcIL60",
-     "published": "2026-11-29T17:07:27+00:00",
-     "thumb": "https://i3.ytimg.com/vi/zGc34BcIL60/hqdefault.jpg",
-     "views": 12
+     "views": 359
     }
    ],
-   "fetchedAt": 1796218113765
+   "fetchedAt": 1796304525159
   },
   "UCVWdAu0wzQ_ahxjKa1BPI3Q": {
    "name": "Invisible Empires",
    "videos": [
+    {
+     "title": "La Historia de Bafar: del Cuarto 4x2 a los 1,200 Millones",
+     "link": "https://www.youtube.com/watch?v=-sNcc4aGu-A",
+     "published": "2026-12-02T22:00:04+00:00",
+     "thumb": "https://i2.ytimg.com/vi/-sNcc4aGu-A/hqdefault.jpg",
+     "views": 6
+    },
     {
      "title": "Historia de Tiendas 3B: de 1 tienda a 3,765 y aun así perdió dinero",
      "link": "https://www.youtube.com/watch?v=N4ii_ikiEE8",
@@ -78,7 +85,7 @@
      "link": "https://www.youtube.com/watch?v=nr8dLfCmsCQ",
      "published": "2026-11-29T22:00:05+00:00",
      "thumb": "https://i3.ytimg.com/vi/nr8dLfCmsCQ/hqdefault.jpg",
-     "views": 3
+     "views": 4
     },
     {
      "title": "Historia de Sabritas: de una bicicleta a venderse a PepsiCo con 2 condiciones",
@@ -92,7 +99,7 @@
      "link": "https://www.youtube.com/watch?v=l_FJr3gJY4k",
      "published": "2026-11-27T22:00:22+00:00",
      "thumb": "https://i1.ytimg.com/vi/l_FJr3gJY4k/hqdefault.jpg",
-     "views": 2
+     "views": 3
     },
     {
      "title": "De 114 Ganaderos a un Imperio de 100.000 Millones: La Historia de Grupo Lala",
@@ -113,17 +120,10 @@
      "link": "https://www.youtube.com/watch?v=rvE9bsRDJD4",
      "published": "2026-11-24T00:00:08+00:00",
      "thumb": "https://i3.ytimg.com/vi/rvE9bsRDJD4/hqdefault.jpg",
-     "views": 46
-    },
-    {
-     "title": "La Oscura Historia de Televisa: La Familia Que Controló la Televisión de México",
-     "link": "https://www.youtube.com/watch?v=g6S4Uk3kMDs",
-     "published": "2026-11-21T22:00:23+00:00",
-     "thumb": "https://i4.ytimg.com/vi/g6S4Uk3kMDs/hqdefault.jpg",
-     "views": 49
+     "views": 47
     }
    ],
-   "fetchedAt": 1796218114957
+   "fetchedAt": 1796304526226
   },
   "UCofH-WClOiS0hPkilRgKgNg": {
    "name": "Lost Chapters",
@@ -175,7 +175,7 @@
      "link": "https://www.youtube.com/shorts/7MPGo8yYmTg",
      "published": "2026-11-23T14:00:22+00:00",
      "thumb": "https://i4.ytimg.com/vi/7MPGo8yYmTg/hqdefault.jpg",
-     "views": 161
+     "views": 162
     },
     {
      "title": "Viking Battle for Paris 885 — How 200 Men Held the City",
@@ -185,24 +185,31 @@
      "views": 2
     }
    ],
-   "fetchedAt": 1796218115960
+   "fetchedAt": 1796304527290
   },
   "UCSP5logpZlbjlj-ROsLoLEA": {
    "name": "Sampoorn Itihas",
    "videos": [
     {
+     "title": "The Library Where the Border Runs Through the Reading Room",
+     "link": "https://www.youtube.com/shorts/ofTKKNYR-vM",
+     "published": "2026-12-03T00:30:15+00:00",
+     "thumb": "https://i4.ytimg.com/vi/ofTKKNYR-vM/hqdefault.jpg",
+     "views": 60
+    },
+    {
      "title": "America's Northernmost Town Exists Because of a Map Error",
      "link": "https://www.youtube.com/shorts/bYb-1Cv6Fqs",
      "published": "2026-12-02T00:30:03+00:00",
      "thumb": "https://i3.ytimg.com/vi/bYb-1Cv6Fqs/hqdefault.jpg",
-     "views": 351
+     "views": 698
     },
     {
      "title": "Point Roberts: The American Town You Can Only Reach Through Canada",
      "link": "https://www.youtube.com/shorts/G_J6XRme5w4",
      "published": "2026-12-01T00:30:02+00:00",
      "thumb": "https://i4.ytimg.com/vi/G_J6XRme5w4/hqdefault.jpg",
-     "views": 217
+     "views": 240
     },
     {
      "title": "History of Iran | 660 BC to 2026 | Iran Ki Mukammal Tareekh Urdu Mein",
@@ -223,48 +230,48 @@
      "link": "https://www.youtube.com/shorts/S5Z4_4GXKc8",
      "published": "2026-11-25T19:22:43+00:00",
      "thumb": "https://i4.ytimg.com/vi/S5Z4_4GXKc8/hqdefault.jpg",
-     "views": 379
+     "views": 381
     },
     {
      "title": "Taj Mahal Built? | The Full Story of Shah Jahan and Mumtaz | Taj Mahal History in Hindi",
      "link": "https://www.youtube.com/watch?v=zC5U_HzdfE4",
      "published": "2026-11-25T14:30:33+00:00",
      "thumb": "https://i3.ytimg.com/vi/zC5U_HzdfE4/hqdefault.jpg",
-     "views": 72
+     "views": 73
     },
     {
      "title": "Kaliningrad: The Piece of Russia That's Not Connected to Russia",
      "link": "https://www.youtube.com/shorts/kqo-14KiYec",
      "published": "2026-11-24T15:48:39+00:00",
      "thumb": "https://i4.ytimg.com/vi/kqo-14KiYec/hqdefault.jpg",
-     "views": 1246
-    },
-    {
-     "title": "Roopkund: The Mysterious Skeleton Lake | Roopkund Skeleton Lake Mystery in Hindi",
-     "link": "https://www.youtube.com/watch?v=1MLRLlbszdE",
-     "published": "2026-11-23T15:28:19+00:00",
-     "thumb": "https://i2.ytimg.com/vi/1MLRLlbszdE/hqdefault.jpg",
-     "views": 106
+     "views": 1248
     }
    ],
-   "fetchedAt": 1796218117066
+   "fetchedAt": 1796304528013
   },
   "UCoUlpDSqRha6LFGOdXy0kqQ": {
    "name": "Apex Depths",
    "videos": [
     {
+     "title": "Why You'd Never Want To Meet An Electric Eel",
+     "link": "https://www.youtube.com/watch?v=NFXAVWPIeHQ",
+     "published": "2026-12-02T14:30:21+00:00",
+     "thumb": "https://i3.ytimg.com/vi/NFXAVWPIeHQ/hqdefault.jpg",
+     "views": 15
+    },
+    {
      "title": "Why You'd Never Want To Meet A Great Barracuda",
      "link": "https://www.youtube.com/watch?v=y3KkIQHy6fE",
      "published": "2026-12-01T14:30:31+00:00",
      "thumb": "https://i2.ytimg.com/vi/y3KkIQHy6fE/hqdefault.jpg",
-     "views": 13
+     "views": 19
     },
     {
      "title": "Why You'd Never Want To Meet A Moray Eel",
      "link": "https://www.youtube.com/watch?v=wAA6yxjx50g",
      "published": "2026-11-29T14:30:23+00:00",
      "thumb": "https://i4.ytimg.com/vi/wAA6yxjx50g/hqdefault.jpg",
-     "views": 50
+     "views": 59
     },
     {
      "title": "Why You'd Never Want To Meet A Blue-Ringed Octopus",
@@ -299,17 +306,10 @@
      "link": "https://www.youtube.com/watch?v=ix6NMmX6giY",
      "published": "2026-11-24T14:30:26+00:00",
      "thumb": "https://i2.ytimg.com/vi/ix6NMmX6giY/hqdefault.jpg",
-     "views": 7
-    },
-    {
-     "title": "Why You'd Never Want To Meet A Mako Shark",
-     "link": "https://www.youtube.com/watch?v=VntwuptallA",
-     "published": "2026-11-23T14:30:22+00:00",
-     "thumb": "https://i3.ytimg.com/vi/VntwuptallA/hqdefault.jpg",
-     "views": 36
+     "views": 8
     }
    ],
-   "fetchedAt": 1796218117958
+   "fetchedAt": 1796304528847
   },
   "UCmWqX8VwfWmtlxZIOnSLsLw": {
    "name": "Space Files",
@@ -371,7 +371,7 @@
      "views": 0
     }
    ],
-   "fetchedAt": 1796218119057
+   "fetchedAt": 1796304529745
   },
   "UC47DLUlNUFv2UK2daslvtgw": {
    "name": "Stick & Shadow",
@@ -384,114 +384,121 @@
      "views": 6
     }
    ],
-   "fetchedAt": 1796218119962
+   "fetchedAt": 1796304530547
   },
   "UC64QD7XTKTJV_jEi88h_5MQ": {
    "name": "Wahlly-Gamer",
    "videos": [
     {
+     "title": "GTA 6 Car Crash — Jason Smashes Into a Truck! 💥",
+     "link": "https://www.youtube.com/shorts/RYUYRj6NS8g",
+     "published": "2026-12-03T09:37:52+00:00",
+     "thumb": "https://i3.ytimg.com/vi/RYUYRj6NS8g/hqdefault.jpg",
+     "views": 84
+    },
+    {
+     "title": "GTA 6 Gun Store — Jason Shops for Rifles at Night! 🔫",
+     "link": "https://www.youtube.com/shorts/SCyePbDg7sY",
+     "published": "2026-12-03T01:27:36+00:00",
+     "thumb": "https://i4.ytimg.com/vi/SCyePbDg7sY/hqdefault.jpg",
+     "views": 219
+    },
+    {
+     "title": "GTA 6 Convertible Carjack — Jason Robs the Trunk & Steals a Truck! 🚗",
+     "link": "https://www.youtube.com/shorts/-htW7ilV0JM",
+     "published": "2026-12-02T14:49:42+00:00",
+     "thumb": "https://i2.ytimg.com/vi/-htW7ilV0JM/hqdefault.jpg",
+     "views": 1160
+    },
+    {
      "title": "GTA 6 Pickup Truck Carjack — Jason Steals a Truck in Broad Daylight! 🛻",
      "link": "https://www.youtube.com/shorts/qYfjN6tdW-E",
      "published": "2026-12-02T09:34:49+00:00",
      "thumb": "https://i2.ytimg.com/vi/qYfjN6tdW-E/hqdefault.jpg",
-     "views": 262
+     "views": 875
     },
     {
      "title": "GTA 6 Daylight Carjack — Jason Yanks the Driver Out of a Sports Car! 🚗",
      "link": "https://www.youtube.com/shorts/dpKMe-9AVDM",
      "published": "2026-12-02T01:17:18+00:00",
      "thumb": "https://i1.ytimg.com/vi/dpKMe-9AVDM/hqdefault.jpg",
-     "views": 721
+     "views": 887
     },
     {
      "title": "GTA 6 Electric Scooter Ride — Jason Cruises Through Vice City! 🛴",
      "link": "https://www.youtube.com/shorts/SEaVdllug8c",
      "published": "2026-12-01T14:45:16+00:00",
      "thumb": "https://i4.ytimg.com/vi/SEaVdllug8c/hqdefault.jpg",
-     "views": 910
+     "views": 927
     },
     {
      "title": "GTA 6 Fighter Jet Sunset Flight — Jason's Jet Takes Fire Over the Ocean! 🔥",
      "link": "https://www.youtube.com/shorts/Tk_7Ismr-T0",
      "published": "2026-12-01T14:41:24+00:00",
      "thumb": "https://i1.ytimg.com/vi/Tk_7Ismr-T0/hqdefault.jpg",
-     "views": 282
+     "views": 429
     },
     {
      "title": "GTA 6 Street Fight — Jason Knocks Out a Stranger in Vice City! 👊",
      "link": "https://www.youtube.com/shorts/hjvMmZO0j1g",
      "published": "2026-12-01T01:30:29+00:00",
      "thumb": "https://i1.ytimg.com/vi/hjvMmZO0j1g/hqdefault.jpg",
-     "views": 1002
-    },
-    {
-     "title": "GTA 6 WASTED to Jet Ski — Jason's Beach Escape! 🌊",
-     "link": "https://www.youtube.com/shorts/czb9FCzAymo",
-     "published": "2026-12-01T01:25:39+00:00",
-     "thumb": "https://i4.ytimg.com/vi/czb9FCzAymo/hqdefault.jpg",
-     "views": 562
-    },
-    {
-     "title": "GTA 6 Seaplane Takeoff — Jason Flies Over the Islands! ✈️",
-     "link": "https://www.youtube.com/shorts/MzQG_xVjW7I",
-     "published": "2026-12-01T01:18:22+00:00",
-     "thumb": "https://i2.ytimg.com/vi/MzQG_xVjW7I/hqdefault.jpg",
-     "views": 752
-    },
-    {
-     "title": "GTA 6 Fighter Jet Takeoff — Jason Flies the Stolen Jet! ✈️",
-     "link": "https://www.youtube.com/shorts/8WBWXD6I6UI",
-     "published": "2026-11-30T14:32:58+00:00",
-     "thumb": "https://i1.ytimg.com/vi/8WBWXD6I6UI/hqdefault.jpg",
-     "views": 937
+     "views": 1008
     }
    ],
-   "fetchedAt": 1796218120966
+   "fetchedAt": 1796304531439
   },
   "UC223qUa4I5EdoCm_pqEHLGA": {
    "name": "Muscle Map",
    "videos": [
     {
+     "title": "Day 33/100 — DIPS 💪 | Muscle Map",
+     "link": "https://www.youtube.com/shorts/dQC5WVEwEyI",
+     "published": "2026-12-02T14:15:38+00:00",
+     "thumb": "https://i1.ytimg.com/vi/dQC5WVEwEyI/hqdefault.jpg",
+     "views": 165
+    },
+    {
      "title": "Day 32/100 — Flutter Kicks 💪 | Muscle Map",
      "link": "https://www.youtube.com/shorts/AYqFt2m0yMI",
      "published": "2026-12-02T08:00:33+00:00",
      "thumb": "https://i2.ytimg.com/vi/AYqFt2m0yMI/hqdefault.jpg",
-     "views": 1005
+     "views": 1015
     },
     {
      "title": "Day 31/100 — Romanian Deadlift 💪 | Muscle Map",
      "link": "https://www.youtube.com/shorts/tEVrp3rC5Ac",
      "published": "2026-12-01T14:15:04+00:00",
      "thumb": "https://i1.ytimg.com/vi/tEVrp3rC5Ac/hqdefault.jpg",
-     "views": 55
+     "views": 115
     },
     {
      "title": "Day 30/100 — Lat Pulldown 💪 | Muscle Map",
      "link": "https://www.youtube.com/shorts/gGn3THvncQE",
      "published": "2026-11-30T08:00:39+00:00",
      "thumb": "https://i4.ytimg.com/vi/gGn3THvncQE/hqdefault.jpg",
-     "views": 70
+     "views": 71
     },
     {
      "title": "Day 29/100 — Diamond Push-Up 💪 | Muscle Map",
      "link": "https://www.youtube.com/shorts/-EUBMymOpU4",
      "published": "2026-11-29T14:30:36+00:00",
      "thumb": "https://i2.ytimg.com/vi/-EUBMymOpU4/hqdefault.jpg",
-     "views": 219
+     "views": 222
     },
     {
      "title": "Day 28/100 — Bicycle Crunch 💪 | Muscle Map",
      "link": "https://www.youtube.com/shorts/H4pqu080qsg",
      "published": "2026-11-28T08:00:35+00:00",
      "thumb": "https://i1.ytimg.com/vi/H4pqu080qsg/hqdefault.jpg",
-     "views": 416
+     "views": 418
     },
     {
      "title": "Day 27/100 — Bulgarian Split Squat 💪 | Muscle Map",
      "link": "https://www.youtube.com/shorts/zk7IOBi7Fys",
      "published": "2026-11-27T14:15:08+00:00",
      "thumb": "https://i3.ytimg.com/vi/zk7IOBi7Fys/hqdefault.jpg",
-     "views": 411
+     "views": 417
     },
     {
      "title": "Day 26/100 — Shrugs 💪 | Muscle Map",
@@ -499,16 +506,9 @@
      "published": "2026-11-27T08:00:17+00:00",
      "thumb": "https://i2.ytimg.com/vi/uQsfbiqx3Fs/hqdefault.jpg",
      "views": 168
-    },
-    {
-     "title": "Barbell Curl — Target: Biceps | Correct Form Tips",
-     "link": "https://www.youtube.com/shorts/oe4yHwisvuA",
-     "published": "2026-11-26T18:44:55+00:00",
-     "thumb": "https://i4.ytimg.com/vi/oe4yHwisvuA/hqdefault.jpg",
-     "views": 186
     }
    ],
-   "fetchedAt": 1796218121867
+   "fetchedAt": 1796304532596
   },
   "UCPNPUvkvuTx7rVVvbJKYLew": {
    "name": "TeeliToonz",
@@ -570,7 +570,7 @@
      "views": 2
     }
    ],
-   "fetchedAt": 1796218122959
+   "fetchedAt": 1796304533804
   }
  }
 }
