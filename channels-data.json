@@ -1,9 +1,16 @@
 {
- "updatedAt": "2026-12-04T13:29:23.716744+00:00",
+ "updatedAt": "2026-12-05T13:28:28.818079+00:00",
  "channels": {
   "UC0muN9k-ye9io1iKFdYXK6A": {
    "name": "Cinematic Realms",
    "videos": [
+    {
+     "title": "The Boy in the Box: Identified After 65 Years",
+     "link": "https://www.youtube.com/shorts/SJIKrIUqUpg",
+     "published": "2026-12-04T14:33:24+00:00",
+     "thumb": "https://i4.ytimg.com/vi/SJIKrIUqUpg/hqdefault.jpg",
+     "views": 2
+    },
     {
      "title": "Isabella Stewart Gardner Museum Heist: $500M Vanished",
      "link": "https://www.youtube.com/shorts/jCjZ91pwGnE",
@@ -16,52 +23,45 @@
      "link": "https://www.youtube.com/shorts/9kCLMI0H83M",
      "published": "2026-12-03T08:56:50+00:00",
      "thumb": "https://i2.ytimg.com/vi/9kCLMI0H83M/hqdefault.jpg",
-     "views": 34
+     "views": 51
     },
     {
      "title": "Bennington Triangle Disappearances: 5 People Vanished",
      "link": "https://www.youtube.com/shorts/uIhNteXezDo",
      "published": "2026-12-02T14:01:38+00:00",
      "thumb": "https://i2.ytimg.com/vi/uIhNteXezDo/hqdefault.jpg",
-     "views": 3
+     "views": 4
     },
     {
      "title": "Mr Bean FELL ASLEEP In Church! 😴 | Classic Mr Bean",
      "link": "https://www.youtube.com/shorts/KBaXkiSVW6M",
      "published": "2026-12-01T22:03:36+00:00",
      "thumb": "https://i4.ytimg.com/vi/KBaXkiSVW6M/hqdefault.jpg",
-     "views": 76
+     "views": 97
     },
     {
      "title": "Chaplin Got LOCKED In With A REAL LION?! 😱 | The Circus (1928)",
      "link": "https://www.youtube.com/shorts/L1bEdKUcJt0",
      "published": "2026-12-01T19:01:07+00:00",
      "thumb": "https://i1.ytimg.com/vi/L1bEdKUcJt0/hqdefault.jpg",
-     "views": 26
+     "views": 31
     },
     {
      "title": "MrBeast's $100,000,000 Ferrari Is the FIRST One Ever?! 😱",
      "link": "https://www.youtube.com/shorts/mhmSgOcezrg",
      "published": "2026-12-01T14:35:41+00:00",
      "thumb": "https://i2.ytimg.com/vi/mhmSgOcezrg/hqdefault.jpg",
-     "views": 1
+     "views": 2
     },
     {
      "title": "Flight 19: 5 Planes Vanished in the Bermuda Triangle 🔍",
      "link": "https://www.youtube.com/shorts/lOuNYiWCg2Q",
      "published": "2026-12-01T14:04:44+00:00",
      "thumb": "https://i1.ytimg.com/vi/lOuNYiWCg2Q/hqdefault.jpg",
-     "views": 0
-    },
-    {
-     "title": "\"It's Not Possible!\" — \"No, It's Necessary.\" 😱 | Interstellar Docking Scene (2014)",
-     "link": "https://www.youtube.com/shorts/S32FGR1KnCQ",
-     "published": "2026-12-01T11:01:18+00:00",
-     "thumb": "https://i4.ytimg.com/vi/S32FGR1KnCQ/hqdefault.jpg",
-     "views": 252
+     "views": 1
     }
    ],
-   "fetchedAt": 1796390964512
+   "fetchedAt": 1796477310660
   },
   "UCVWdAu0wzQ_ahxjKa1BPI3Q": {
    "name": "Invisible Empires",
@@ -71,14 +71,14 @@
      "link": "https://www.youtube.com/watch?v=BC8ulcHlLx0",
      "published": "2026-12-03T22:00:36+00:00",
      "thumb": "https://i3.ytimg.com/vi/BC8ulcHlLx0/hqdefault.jpg",
-     "views": 1
+     "views": 20
     },
     {
      "title": "La Historia de Bafar: del Cuarto 4x2 a los 1,200 Millones",
      "link": "https://www.youtube.com/watch?v=-sNcc4aGu-A",
      "published": "2026-12-02T22:00:04+00:00",
      "thumb": "https://i2.ytimg.com/vi/-sNcc4aGu-A/hqdefault.jpg",
-     "views": 13
+     "views": 19
     },
     {
      "title": "Historia de Tiendas 3B: de 1 tienda a 3,765 y aun así perdió dinero",
@@ -99,14 +99,14 @@
      "link": "https://www.youtube.com/watch?v=6tsk-9KByFs",
      "published": "2026-11-28T22:00:37+00:00",
      "thumb": "https://i3.ytimg.com/vi/6tsk-9KByFs/hqdefault.jpg",
-     "views": 4
+     "views": 5
     },
     {
      "title": "Quién es el dueño de Truper: del tianguis a un imperio invisible",
      "link": "https://www.youtube.com/watch?v=l_FJr3gJY4k",
      "published": "2026-11-27T22:00:22+00:00",
      "thumb": "https://i1.ytimg.com/vi/l_FJr3gJY4k/hqdefault.jpg",
-     "views": 5
+     "views": 7
     },
     {
      "title": "De 114 Ganaderos a un Imperio de 100.000 Millones: La Historia de Grupo Lala",
@@ -123,7 +123,7 @@
      "views": 5
     }
    ],
-   "fetchedAt": 1796390965421
+   "fetchedAt": 1796477312120
   },
   "UCofH-WClOiS0hPkilRgKgNg": {
    "name": "Lost Chapters",
@@ -133,21 +133,21 @@
      "link": "https://www.youtube.com/watch?v=_D5kUnPqHzE",
      "published": "2026-11-28T14:30:28+00:00",
      "thumb": "https://i4.ytimg.com/vi/_D5kUnPqHzE/hqdefault.jpg",
-     "views": 1
+     "views": 2
     },
     {
      "title": "The Anatomy of Silence: Decoding the Indus Script",
      "link": "https://www.youtube.com/watch?v=VoH1XqQ_OaE",
      "published": "2026-11-27T14:30:24+00:00",
      "thumb": "https://i3.ytimg.com/vi/VoH1XqQ_OaE/hqdefault.jpg",
-     "views": 0
+     "views": 1
     },
     {
      "title": "The Escalation of a Myth: The True Story of El Dorado",
      "link": "https://www.youtube.com/watch?v=aqhtgizfIpY",
      "published": "2026-11-27T14:30:04+00:00",
      "thumb": "https://i2.ytimg.com/vi/aqhtgizfIpY/hqdefault.jpg",
-     "views": 0
+     "views": 1
     },
     {
      "title": "Peasants' Revolt 1381 — When England's Peasants Stormed London",
@@ -185,7 +185,7 @@
      "views": 2
     }
    ],
-   "fetchedAt": 1796390966116
+   "fetchedAt": 1796477314200
   },
   "UCSP5logpZlbjlj-ROsLoLEA": {
    "name": "Sampoorn Itihas",
@@ -195,7 +195,7 @@
      "link": "https://www.youtube.com/shorts/ofTKKNYR-vM",
      "published": "2026-12-03T00:30:15+00:00",
      "thumb": "https://i4.ytimg.com/vi/ofTKKNYR-vM/hqdefault.jpg",
-     "views": 137
+     "views": 163
     },
     {
      "title": "America's Northernmost Town Exists Because of a Map Error",
@@ -216,7 +216,7 @@
      "link": "https://www.youtube.com/watch?v=dhSebxcwr8E",
      "published": "2026-11-27T14:30:09+00:00",
      "thumb": "https://i1.ytimg.com/vi/dhSebxcwr8E/hqdefault.jpg",
-     "views": 102
+     "views": 103
     },
     {
      "title": "Two Islands, 3.8 km Apart — But 21 Hours Apart in Time",
@@ -230,7 +230,7 @@
      "link": "https://www.youtube.com/shorts/S5Z4_4GXKc8",
      "published": "2026-11-25T19:22:43+00:00",
      "thumb": "https://i4.ytimg.com/vi/S5Z4_4GXKc8/hqdefault.jpg",
-     "views": 381
+     "views": 384
     },
     {
      "title": "Taj Mahal Built? | The Full Story of Shah Jahan and Mumtaz | Taj Mahal History in Hindi",
@@ -247,7 +247,7 @@
      "views": 1248
     }
    ],
-   "fetchedAt": 1796390966917
+   "fetchedAt": 1796477315628
   },
   "UCoUlpDSqRha6LFGOdXy0kqQ": {
    "name": "Apex Depths",
@@ -257,14 +257,14 @@
      "link": "https://www.youtube.com/watch?v=NFXAVWPIeHQ",
      "published": "2026-12-02T14:30:21+00:00",
      "thumb": "https://i3.ytimg.com/vi/NFXAVWPIeHQ/hqdefault.jpg",
-     "views": 19
+     "views": 22
     },
     {
      "title": "Why You'd Never Want To Meet A Great Barracuda",
      "link": "https://www.youtube.com/watch?v=y3KkIQHy6fE",
      "published": "2026-12-01T14:30:31+00:00",
      "thumb": "https://i2.ytimg.com/vi/y3KkIQHy6fE/hqdefault.jpg",
-     "views": 22
+     "views": 47
     },
     {
      "title": "Why You'd Never Want To Meet A Moray Eel",
@@ -309,7 +309,7 @@
      "views": 8
     }
    ],
-   "fetchedAt": 1796390967916
+   "fetchedAt": 1796477316873
   },
   "UCmWqX8VwfWmtlxZIOnSLsLw": {
    "name": "Space Files",
@@ -354,7 +354,7 @@
      "link": "https://www.youtube.com/watch?v=5oMk5NIGpls",
      "published": "2026-11-18T14:30:15+00:00",
      "thumb": "https://i2.ytimg.com/vi/5oMk5NIGpls/hqdefault.jpg",
-     "views": 0
+     "views": 1
     },
     {
      "title": "NASA Just Found Water on Mars — Twice in One Day",
@@ -371,7 +371,7 @@
      "views": 0
     }
    ],
-   "fetchedAt": 1796390968915
+   "fetchedAt": 1796477318238
   },
   "UC47DLUlNUFv2UK2daslvtgw": {
    "name": "Stick & Shadow",
@@ -384,7 +384,7 @@
      "views": 6
     }
    ],
-   "fetchedAt": 1796390969715
+   "fetchedAt": 1796477319536
   },
   "UC64QD7XTKTJV_jEi88h_5MQ": {
    "name": "Wahlly-Gamer",
@@ -394,14 +394,14 @@
      "link": "https://www.youtube.com/shorts/RYUYRj6NS8g",
      "published": "2026-12-03T09:37:52+00:00",
      "thumb": "https://i3.ytimg.com/vi/RYUYRj6NS8g/hqdefault.jpg",
-     "views": 163
+     "views": 162
     },
     {
      "title": "GTA 6 Gun Store — Jason Shops for Rifles at Night! 🔫",
      "link": "https://www.youtube.com/shorts/SCyePbDg7sY",
      "published": "2026-12-03T01:27:36+00:00",
      "thumb": "https://i4.ytimg.com/vi/SCyePbDg7sY/hqdefault.jpg",
-     "views": 222
+     "views": 225
     },
     {
      "title": "GTA 6 Convertible Carjack — Jason Robs the Trunk & Steals a Truck! 🚗",
@@ -415,14 +415,14 @@
      "link": "https://www.youtube.com/shorts/qYfjN6tdW-E",
      "published": "2026-12-02T09:34:49+00:00",
      "thumb": "https://i2.ytimg.com/vi/qYfjN6tdW-E/hqdefault.jpg",
-     "views": 892
+     "views": 894
     },
     {
      "title": "GTA 6 Daylight Carjack — Jason Yanks the Driver Out of a Sports Car! 🚗",
      "link": "https://www.youtube.com/shorts/dpKMe-9AVDM",
      "published": "2026-12-02T01:17:18+00:00",
      "thumb": "https://i1.ytimg.com/vi/dpKMe-9AVDM/hqdefault.jpg",
-     "views": 1140
+     "views": 1132
     },
     {
      "title": "GTA 6 Electric Scooter Ride — Jason Cruises Through Vice City! 🛴",
@@ -443,10 +443,10 @@
      "link": "https://www.youtube.com/shorts/hjvMmZO0j1g",
      "published": "2026-12-01T01:30:29+00:00",
      "thumb": "https://i1.ytimg.com/vi/hjvMmZO0j1g/hqdefault.jpg",
-     "views": 1009
+     "views": 1012
     }
    ],
-   "fetchedAt": 1796390970614
+   "fetchedAt": 1796477320893
   },
   "UC223qUa4I5EdoCm_pqEHLGA": {
    "name": "Muscle Map",
@@ -456,35 +456,35 @@
      "link": "https://www.youtube.com/shorts/dQC5WVEwEyI",
      "published": "2026-12-02T14:15:38+00:00",
      "thumb": "https://i1.ytimg.com/vi/dQC5WVEwEyI/hqdefault.jpg",
-     "views": 286
+     "views": 333
     },
     {
      "title": "Day 32/100 — Flutter Kicks 💪 | Muscle Map",
      "link": "https://www.youtube.com/shorts/AYqFt2m0yMI",
      "published": "2026-12-02T08:00:33+00:00",
      "thumb": "https://i2.ytimg.com/vi/AYqFt2m0yMI/hqdefault.jpg",
-     "views": 1021
+     "views": 1026
     },
     {
      "title": "Day 31/100 — Romanian Deadlift 💪 | Muscle Map",
      "link": "https://www.youtube.com/shorts/tEVrp3rC5Ac",
      "published": "2026-12-01T14:15:04+00:00",
      "thumb": "https://i1.ytimg.com/vi/tEVrp3rC5Ac/hqdefault.jpg",
-     "views": 123
+     "views": 125
     },
     {
      "title": "Day 30/100 — Lat Pulldown 💪 | Muscle Map",
      "link": "https://www.youtube.com/shorts/gGn3THvncQE",
      "published": "2026-11-30T08:00:39+00:00",
      "thumb": "https://i4.ytimg.com/vi/gGn3THvncQE/hqdefault.jpg",
-     "views": 72
+     "views": 76
     },
     {
      "title": "Day 29/100 — Diamond Push-Up 💪 | Muscle Map",
      "link": "https://www.youtube.com/shorts/-EUBMymOpU4",
      "published": "2026-11-29T14:30:36+00:00",
      "thumb": "https://i2.ytimg.com/vi/-EUBMymOpU4/hqdefault.jpg",
-     "views": 226
+     "views": 229
     },
     {
      "title": "Day 28/100 — Bicycle Crunch 💪 | Muscle Map",
@@ -498,7 +498,7 @@
      "link": "https://www.youtube.com/shorts/zk7IOBi7Fys",
      "published": "2026-11-27T14:15:08+00:00",
      "thumb": "https://i3.ytimg.com/vi/zk7IOBi7Fys/hqdefault.jpg",
-     "views": 418
+     "views": 420
     },
     {
      "title": "Day 26/100 — Shrugs 💪 | Muscle Map",
@@ -508,7 +508,7 @@
      "views": 168
     }
    ],
-   "fetchedAt": 1796390971458
+   "fetchedAt": 1796477322170
   },
   "UCPNPUvkvuTx7rVVvbJKYLew": {
    "name": "TeeliToonz",
@@ -570,7 +570,7 @@
      "views": 2
     }
    ],
-   "fetchedAt": 1796390972353
+   "fetchedAt": 1796477323494
   }
  }
 }
