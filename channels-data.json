@@ -1,22 +1,50 @@
 {
- "updatedAt": "2026-12-07T13:28:22.418862+00:00",
+ "updatedAt": "2026-12-08T13:28:19.987791+00:00",
  "channels": {
   "UC0muN9k-ye9io1iKFdYXK6A": {
    "name": "Cinematic Realms",
    "videos": [
     {
+     "title": "Chaplin Hid In The MIRROR MAZE?! 😱 | The Circus (1928)",
+     "link": "https://www.youtube.com/shorts/ePa4pN8kKdI",
+     "published": "2026-12-08T08:18:33+00:00",
+     "thumb": "https://i2.ytimg.com/vi/ePa4pN8kKdI/hqdefault.jpg",
+     "views": 0
+    },
+    {
+     "title": "MrBeast Grocery Store Challenge — He Lived There 45 Days, Won $450,000?! 😱",
+     "link": "https://www.youtube.com/shorts/mzzBNOVGG24",
+     "published": "2026-12-08T04:48:03+00:00",
+     "thumb": "https://i2.ytimg.com/vi/mzzBNOVGG24/hqdefault.jpg",
+     "views": 1
+    },
+    {
+     "title": "Monkeys ATTACKED Chaplin On The Tightrope?! 😱 | The Circus (1928)",
+     "link": "https://www.youtube.com/shorts/KU59-jhJm54",
+     "published": "2026-12-07T19:50:35+00:00",
+     "thumb": "https://i4.ytimg.com/vi/KU59-jhJm54/hqdefault.jpg",
+     "views": 16
+    },
+    {
+     "title": "The Lead Masks Case 1966: Waiting for the Signal",
+     "link": "https://www.youtube.com/shorts/DrGc4uoqUzg",
+     "published": "2026-12-07T14:06:48+00:00",
+     "thumb": "https://i1.ytimg.com/vi/DrGc4uoqUzg/hqdefault.jpg",
+     "views": 3
+    },
+    {
      "title": "He WON $800,000 On The DEADLIEST Obstacle Course?! 😱",
      "link": "https://www.youtube.com/shorts/JdYJaM3T6xw",
      "published": "2026-12-06T19:00:57+00:00",
      "thumb": "https://i3.ytimg.com/vi/JdYJaM3T6xw/hqdefault.jpg",
-     "views": 5
+     "views": 6
     },
     {
      "title": "Mr Bean DROVE From An ARMCHAIR?! 😱 | Classic Mr Bean",
      "link": "https://www.youtube.com/shorts/xWWcHvibghI",
      "published": "2026-12-06T14:58:03+00:00",
      "thumb": "https://i1.ytimg.com/vi/xWWcHvibghI/hqdefault.jpg",
-     "views": 22
+     "views": 30
     },
     {
      "title": "The Bloop Mystery Explained: What Was That Sound?",
@@ -30,48 +58,27 @@
      "link": "https://www.youtube.com/shorts/D-OwYPI8L1c",
      "published": "2026-12-06T11:26:31+00:00",
      "thumb": "https://i1.ytimg.com/vi/D-OwYPI8L1c/hqdefault.jpg",
-     "views": 43
-    },
-    {
-     "title": "Chaplin Fell ASLEEP On A Statue?! 😱 | City Lights (1931)",
-     "link": "https://www.youtube.com/shorts/cy-iRqf8YUc",
-     "published": "2026-12-06T07:55:25+00:00",
-     "thumb": "https://i4.ytimg.com/vi/cy-iRqf8YUc/hqdefault.jpg",
-     "views": 2
-    },
-    {
-     "title": "Chaplin Skated BLINDFOLDED On The Edge?! 😱 | Modern Times (1936)",
-     "link": "https://www.youtube.com/shorts/ChDb-G-Phq8",
-     "published": "2026-12-06T04:16:18+00:00",
-     "thumb": "https://i4.ytimg.com/vi/ChDb-G-Phq8/hqdefault.jpg",
-     "views": 27
-    },
-    {
-     "title": "MrBeast Stranded 7 Days On An Island — Then They Caught A CHICKEN?! 😱",
-     "link": "https://www.youtube.com/shorts/IXHx47c8Lcs",
-     "published": "2026-12-05T21:18:54+00:00",
-     "thumb": "https://i2.ytimg.com/vi/IXHx47c8Lcs/hqdefault.jpg",
-     "views": 21
-    },
-    {
-     "title": "The Boy in the Box: Identified After 65 Years",
-     "link": "https://www.youtube.com/shorts/SJIKrIUqUpg",
-     "published": "2026-12-04T14:33:24+00:00",
-     "thumb": "https://i4.ytimg.com/vi/SJIKrIUqUpg/hqdefault.jpg",
-     "views": 5
+     "views": 60
     }
    ],
-   "fetchedAt": 1796650103692
+   "fetchedAt": 1796736501015
   },
   "UCVWdAu0wzQ_ahxjKa1BPI3Q": {
    "name": "Invisible Empires",
    "videos": [
     {
+     "title": "Historia de El Puerto de Liverpool: De Cajón a Medio Nordstrom",
+     "link": "https://www.youtube.com/watch?v=jlYZ_As77gI",
+     "published": "2026-12-07T22:00:31+00:00",
+     "thumb": "https://i3.ytimg.com/vi/jlYZ_As77gI/hqdefault.jpg",
+     "views": 4
+    },
+    {
      "title": "Historia de Pascual Boing: Los Obreros Que Se Quedaron Con Todo",
      "link": "https://www.youtube.com/watch?v=2GwtxaE7TAU",
      "published": "2026-12-06T22:00:21+00:00",
      "thumb": "https://i3.ytimg.com/vi/2GwtxaE7TAU/hqdefault.jpg",
-     "views": 2
+     "views": 3
     },
     {
      "title": "Historia de Kimberly Clark: del Molino de Papel a Comprar Tylenol",
@@ -85,7 +92,7 @@
      "link": "https://www.youtube.com/watch?v=BC8ulcHlLx0",
      "published": "2026-12-03T22:00:36+00:00",
      "thumb": "https://i3.ytimg.com/vi/BC8ulcHlLx0/hqdefault.jpg",
-     "views": 21
+     "views": 22
     },
     {
      "title": "La Historia de Bafar: del Cuarto 4x2 a los 1,200 Millones",
@@ -114,16 +121,9 @@
      "published": "2026-11-28T22:00:37+00:00",
      "thumb": "https://i3.ytimg.com/vi/6tsk-9KByFs/hqdefault.jpg",
      "views": 5
-    },
-    {
-     "title": "Quién es el dueño de Truper: del tianguis a un imperio invisible",
-     "link": "https://www.youtube.com/watch?v=l_FJr3gJY4k",
-     "published": "2026-11-27T22:00:22+00:00",
-     "thumb": "https://i1.ytimg.com/vi/l_FJr3gJY4k/hqdefault.jpg",
-     "views": 7
     }
    ],
-   "fetchedAt": 1796650104489
+   "fetchedAt": 1796736502066
   },
   "UCofH-WClOiS0hPkilRgKgNg": {
    "name": "Lost Chapters",
@@ -133,7 +133,7 @@
      "link": "https://www.youtube.com/watch?v=_D5kUnPqHzE",
      "published": "2026-11-28T14:30:28+00:00",
      "thumb": "https://i4.ytimg.com/vi/_D5kUnPqHzE/hqdefault.jpg",
-     "views": 4
+     "views": 6
     },
     {
      "title": "The Anatomy of Silence: Decoding the Indus Script",
@@ -154,14 +154,14 @@
      "link": "https://www.youtube.com/watch?v=yevJKQLryRA",
      "published": "2026-11-25T14:30:19+00:00",
      "thumb": "https://i2.ytimg.com/vi/yevJKQLryRA/hqdefault.jpg",
-     "views": 5
+     "views": 6
     },
     {
      "title": "D.B. Cooper | The Man Who Vanished With $200,000",
      "link": "https://www.youtube.com/watch?v=OSHeFhoaQK4",
      "published": "2026-11-24T16:44:43+00:00",
      "thumb": "https://i4.ytimg.com/vi/OSHeFhoaQK4/hqdefault.jpg",
-     "views": 7
+     "views": 8
     },
     {
      "title": "Defenestration of Prague 1618 — Three Men Thrown Out a Window Started a War",
@@ -185,86 +185,93 @@
      "views": 2
     }
    ],
-   "fetchedAt": 1796650105489
+   "fetchedAt": 1796736503116
   },
   "UCSP5logpZlbjlj-ROsLoLEA": {
    "name": "Sampoorn Itihas",
    "videos": [
     {
+     "title": "The Spanish Town Trapped Inside France — Saved by One Word",
+     "link": "https://www.youtube.com/shorts/l3nSRsgDTgg",
+     "published": "2026-12-08T00:30:27+00:00",
+     "thumb": "https://i1.ytimg.com/vi/l3nSRsgDTgg/hqdefault.jpg",
+     "views": 107
+    },
+    {
+     "title": "The Italian Town Trapped Inside Switzerland",
+     "link": "https://www.youtube.com/shorts/6wZ-p-Skd_Y",
+     "published": "2026-12-08T00:30:18+00:00",
+     "thumb": "https://i3.ytimg.com/vi/6wZ-p-Skd_Y/hqdefault.jpg",
+     "views": 48
+    },
+    {
      "title": "Bir Tawil: The Land No Country Wants",
      "link": "https://www.youtube.com/shorts/dAbcWOQOxR0",
      "published": "2026-12-07T00:30:36+00:00",
      "thumb": "https://i1.ytimg.com/vi/dAbcWOQOxR0/hqdefault.jpg",
-     "views": 235
+     "views": 260
     },
     {
      "title": "The Country Hidden INSIDE South Africa",
      "link": "https://www.youtube.com/shorts/wVRvgA8nU1o",
      "published": "2026-12-07T00:30:35+00:00",
      "thumb": "https://i4.ytimg.com/vi/wVRvgA8nU1o/hqdefault.jpg",
-     "views": 355
+     "views": 1198
     },
     {
      "title": "The Entire History of Iran | From Cyrus to the Nuclear Standoff (660 BC – 2026)",
      "link": "https://www.youtube.com/watch?v=pHqvHNhBQpA",
      "published": "2026-12-06T14:30:29+00:00",
      "thumb": "https://i1.ytimg.com/vi/pHqvHNhBQpA/hqdefault.jpg",
-     "views": 21
+     "views": 41
     },
     {
      "title": "Baarle: The Town Where the Border Runs Through Houses",
      "link": "https://www.youtube.com/shorts/bNy9m6Vk5bc",
      "published": "2026-12-06T00:30:19+00:00",
      "thumb": "https://i3.ytimg.com/vi/bNy9m6Vk5bc/hqdefault.jpg",
-     "views": 969
+     "views": 1077
     },
     {
      "title": "The Library Where the Border Runs Through the Reading Room",
      "link": "https://www.youtube.com/shorts/ofTKKNYR-vM",
      "published": "2026-12-03T00:30:15+00:00",
      "thumb": "https://i4.ytimg.com/vi/ofTKKNYR-vM/hqdefault.jpg",
-     "views": 163
+     "views": 165
     },
     {
      "title": "America's Northernmost Town Exists Because of a Map Error",
      "link": "https://www.youtube.com/shorts/bYb-1Cv6Fqs",
      "published": "2026-12-02T00:30:03+00:00",
      "thumb": "https://i3.ytimg.com/vi/bYb-1Cv6Fqs/hqdefault.jpg",
-     "views": 810
-    },
-    {
-     "title": "Point Roberts: The American Town You Can Only Reach Through Canada",
-     "link": "https://www.youtube.com/shorts/G_J6XRme5w4",
-     "published": "2026-12-01T00:30:02+00:00",
-     "thumb": "https://i4.ytimg.com/vi/G_J6XRme5w4/hqdefault.jpg",
-     "views": 241
-    },
-    {
-     "title": "History of Iran | 660 BC to 2026 | Iran Ki Mukammal Tareekh Urdu Mein",
-     "link": "https://www.youtube.com/watch?v=dhSebxcwr8E",
-     "published": "2026-11-27T14:30:09+00:00",
-     "thumb": "https://i1.ytimg.com/vi/dhSebxcwr8E/hqdefault.jpg",
-     "views": 104
+     "views": 812
     }
    ],
-   "fetchedAt": 1796650106585
+   "fetchedAt": 1796736504043
   },
   "UCoUlpDSqRha6LFGOdXy0kqQ": {
    "name": "Apex Depths",
    "videos": [
     {
+     "title": "Why You'd Never Want To Meet A Thresher Shark",
+     "link": "https://www.youtube.com/watch?v=EPT9lkoDIqQ",
+     "published": "2026-12-07T14:30:36+00:00",
+     "thumb": "https://i2.ytimg.com/vi/EPT9lkoDIqQ/hqdefault.jpg",
+     "views": 9
+    },
+    {
      "title": "Why You'd Never Want To Meet A Lionfish",
      "link": "https://www.youtube.com/watch?v=RyayEXz33u0",
      "published": "2026-12-06T14:30:21+00:00",
      "thumb": "https://i3.ytimg.com/vi/RyayEXz33u0/hqdefault.jpg",
-     "views": 9
+     "views": 11
     },
     {
      "title": "Why You'd Never Want To Meet A Stonefish",
      "link": "https://www.youtube.com/watch?v=jWksGlJHUOc",
      "published": "2026-12-05T14:30:14+00:00",
      "thumb": "https://i3.ytimg.com/vi/jWksGlJHUOc/hqdefault.jpg",
-     "views": 20
+     "views": 26
     },
     {
      "title": "Why You'd Never Want To Meet An Electric Eel",
@@ -285,7 +292,7 @@
      "link": "https://www.youtube.com/watch?v=wAA6yxjx50g",
      "published": "2026-11-29T14:30:23+00:00",
      "thumb": "https://i4.ytimg.com/vi/wAA6yxjx50g/hqdefault.jpg",
-     "views": 61
+     "views": 62
     },
     {
      "title": "Why You'd Never Want To Meet A Blue-Ringed Octopus",
@@ -299,17 +306,10 @@
      "link": "https://www.youtube.com/watch?v=xUfcuDzhxFs",
      "published": "2026-11-27T14:30:16+00:00",
      "thumb": "https://i1.ytimg.com/vi/xUfcuDzhxFs/hqdefault.jpg",
-     "views": 16
-    },
-    {
-     "title": "Why You'd Never Want To Meet A Leopard Seal",
-     "link": "https://www.youtube.com/watch?v=vGHnJIitFq0",
-     "published": "2026-11-26T14:30:38+00:00",
-     "thumb": "https://i3.ytimg.com/vi/vGHnJIitFq0/hqdefault.jpg",
-     "views": 15
+     "views": 18
     }
    ],
-   "fetchedAt": 1796650107414
+   "fetchedAt": 1796736505041
   },
   "UCmWqX8VwfWmtlxZIOnSLsLw": {
    "name": "Space Files",
@@ -371,7 +371,7 @@
      "views": 0
     }
    ],
-   "fetchedAt": 1796650108401
+   "fetchedAt": 1796736505952
   },
   "UC47DLUlNUFv2UK2daslvtgw": {
    "name": "Stick & Shadow",
@@ -384,11 +384,25 @@
      "views": 6
     }
    ],
-   "fetchedAt": 1796650109185
+   "fetchedAt": 1796736506629
   },
   "UC64QD7XTKTJV_jEi88h_5MQ": {
    "name": "Wahlly-Gamer",
    "videos": [
+    {
+     "title": "GTA 6 Highway Overtake — Jason Weaves Through Traffic! 🛣️",
+     "link": "https://www.youtube.com/shorts/drp45VVb7F0",
+     "published": "2026-12-08T09:09:56+00:00",
+     "thumb": "https://i1.ytimg.com/vi/drp45VVb7F0/hqdefault.jpg",
+     "views": 2
+    },
+    {
+     "title": "GTA 6 Keys Causeway Drive — Jason Speeds Across the Ocean Bridge! 🌊",
+     "link": "https://www.youtube.com/shorts/U8TQt9XYQGs",
+     "published": "2026-12-08T01:26:29+00:00",
+     "thumb": "https://i2.ytimg.com/vi/U8TQt9XYQGs/hqdefault.jpg",
+     "views": 1
+    },
     {
      "title": "GTA 6 Blue Sports Car Drift — Jason Slides Through Vice City! 💨",
      "link": "https://www.youtube.com/shorts/kUCixgTW2tw",
@@ -422,7 +436,7 @@
      "link": "https://www.youtube.com/shorts/qYfjN6tdW-E",
      "published": "2026-12-02T09:34:49+00:00",
      "thumb": "https://i2.ytimg.com/vi/qYfjN6tdW-E/hqdefault.jpg",
-     "views": 895
+     "views": 896
     },
     {
      "title": "GTA 6 Daylight Carjack — Jason Yanks the Driver Out of a Sports Car! 🚗",
@@ -430,33 +444,26 @@
      "published": "2026-12-02T01:17:18+00:00",
      "thumb": "https://i1.ytimg.com/vi/dpKMe-9AVDM/hqdefault.jpg",
      "views": 1132
-    },
-    {
-     "title": "GTA 6 Electric Scooter Ride — Jason Cruises Through Vice City! 🛴",
-     "link": "https://www.youtube.com/shorts/SEaVdllug8c",
-     "published": "2026-12-01T14:45:16+00:00",
-     "thumb": "https://i4.ytimg.com/vi/SEaVdllug8c/hqdefault.jpg",
-     "views": 1033
-    },
-    {
-     "title": "GTA 6 Fighter Jet Sunset Flight — Jason's Jet Takes Fire Over the Ocean! 🔥",
-     "link": "https://www.youtube.com/shorts/Tk_7Ismr-T0",
-     "published": "2026-12-01T14:41:24+00:00",
-     "thumb": "https://i1.ytimg.com/vi/Tk_7Ismr-T0/hqdefault.jpg",
-     "views": 455
     }
    ],
-   "fetchedAt": 1796650110096
+   "fetchedAt": 1796736507584
   },
   "UC223qUa4I5EdoCm_pqEHLGA": {
    "name": "Muscle Map",
    "videos": [
     {
+     "title": "Day 34/100 — Seated Cable Row 💪 | Muscle Map",
+     "link": "https://www.youtube.com/shorts/vNmnplU7PFs",
+     "published": "2026-12-08T08:00:20+00:00",
+     "thumb": "https://i3.ytimg.com/vi/vNmnplU7PFs/hqdefault.jpg",
+     "views": 20
+    },
+    {
      "title": "Day 33/100 — DIPS 💪 | Muscle Map",
      "link": "https://www.youtube.com/shorts/dQC5WVEwEyI",
      "published": "2026-12-02T14:15:38+00:00",
      "thumb": "https://i1.ytimg.com/vi/dQC5WVEwEyI/hqdefault.jpg",
-     "views": 336
+     "views": 339
     },
     {
      "title": "Day 32/100 — Flutter Kicks 💪 | Muscle Map",
@@ -477,21 +484,21 @@
      "link": "https://www.youtube.com/shorts/gGn3THvncQE",
      "published": "2026-11-30T08:00:39+00:00",
      "thumb": "https://i4.ytimg.com/vi/gGn3THvncQE/hqdefault.jpg",
-     "views": 76
+     "views": 77
     },
     {
      "title": "Day 29/100 — Diamond Push-Up 💪 | Muscle Map",
      "link": "https://www.youtube.com/shorts/-EUBMymOpU4",
      "published": "2026-11-29T14:30:36+00:00",
      "thumb": "https://i2.ytimg.com/vi/-EUBMymOpU4/hqdefault.jpg",
-     "views": 229
+     "views": 230
     },
     {
      "title": "Day 28/100 — Bicycle Crunch 💪 | Muscle Map",
      "link": "https://www.youtube.com/shorts/H4pqu080qsg",
      "published": "2026-11-28T08:00:35+00:00",
      "thumb": "https://i1.ytimg.com/vi/H4pqu080qsg/hqdefault.jpg",
-     "views": 421
+     "views": 425
     },
     {
      "title": "Day 27/100 — Bulgarian Split Squat 💪 | Muscle Map",
@@ -499,16 +506,9 @@
      "published": "2026-11-27T14:15:08+00:00",
      "thumb": "https://i3.ytimg.com/vi/zk7IOBi7Fys/hqdefault.jpg",
      "views": 420
-    },
-    {
-     "title": "Day 26/100 — Shrugs 💪 | Muscle Map",
-     "link": "https://www.youtube.com/shorts/uQsfbiqx3Fs",
-     "published": "2026-11-27T08:00:17+00:00",
-     "thumb": "https://i2.ytimg.com/vi/uQsfbiqx3Fs/hqdefault.jpg",
-     "views": 168
     }
    ],
-   "fetchedAt": 1796650111391
+   "fetchedAt": 1796736508279
   },
   "UCPNPUvkvuTx7rVVvbJKYLew": {
    "name": "TeeliToonz",
@@ -570,7 +570,7 @@
      "views": 2
     }
    ],
-   "fetchedAt": 1796650112499
+   "fetchedAt": 1796736509352
   }
  }
 }
