@@ -1,9 +1,16 @@
 {
- "updatedAt": "2026-12-12T13:28:20.618991+00:00",
+ "updatedAt": "2026-12-13T13:28:21.355855+00:00",
  "channels": {
   "UC0muN9k-ye9io1iKFdYXK6A": {
    "name": "Cinematic Realms",
    "videos": [
+    {
+     "title": "Mr Bean Turned Lunch Into A RACE! 😱 | Classic Mr Bean",
+     "link": "https://www.youtube.com/shorts/8iUpjDMjX6w",
+     "published": "2026-12-12T15:46:18+00:00",
+     "thumb": "https://i1.ytimg.com/vi/8iUpjDMjX6w/hqdefault.jpg",
+     "views": 5
+    },
     {
      "title": "Elisa Lam Elevator Footage: What Happened?",
      "link": "https://www.youtube.com/shorts/bOJufXFSpxk",
@@ -16,21 +23,21 @@
      "link": "https://www.youtube.com/shorts/As4VQ0jPivE",
      "published": "2026-12-11T12:42:13+00:00",
      "thumb": "https://i2.ytimg.com/vi/As4VQ0jPivE/hqdefault.jpg",
-     "views": 53
+     "views": 95
     },
     {
      "title": "The Kid Made PANCAKES For Chaplin! 😱 | The Kid (1921)",
      "link": "https://www.youtube.com/shorts/gOzHhl3OtiY",
      "published": "2026-12-11T09:10:11+00:00",
      "thumb": "https://i4.ytimg.com/vi/gOzHhl3OtiY/hqdefault.jpg",
-     "views": 6
+     "views": 23
     },
     {
      "title": "MrBeast Pyramids Egypt — He Buried $10,000 Gold Inside The Sphinx! 😱",
      "link": "https://www.youtube.com/shorts/u2pRX_Q7Kmg",
      "published": "2026-12-11T05:44:33+00:00",
      "thumb": "https://i2.ytimg.com/vi/u2pRX_Q7Kmg/hqdefault.jpg",
-     "views": 35
+     "views": 86
     },
     {
      "title": "Mr Bean Changed At The Beach WITHOUT Undressing! 😱 | Classic Mr Bean",
@@ -44,24 +51,17 @@
      "link": "https://www.youtube.com/shorts/39_j72N8t5I",
      "published": "2026-12-10T15:59:27+00:00",
      "thumb": "https://i4.ytimg.com/vi/39_j72N8t5I/hqdefault.jpg",
-     "views": 7
+     "views": 27
     },
     {
      "title": "MrBeast Sent A REAL Train Into A Giant Pit! 😱",
      "link": "https://www.youtube.com/shorts/dicTxex37V4",
      "published": "2026-12-10T13:27:09+00:00",
      "thumb": "https://i1.ytimg.com/vi/dicTxex37V4/hqdefault.jpg",
-     "views": 22
-    },
-    {
-     "title": "100 Days In A Nuclear Bunker — They FINALLY Saw The Sun! 😱 | MrBeast",
-     "link": "https://www.youtube.com/shorts/T0qG254KmYM",
-     "published": "2026-12-10T06:19:51+00:00",
-     "thumb": "https://i1.ytimg.com/vi/T0qG254KmYM/hqdefault.jpg",
-     "views": 44
+     "views": 24
     }
    ],
-   "fetchedAt": 1797082102028
+   "fetchedAt": 1797168502496
   },
   "UCVWdAu0wzQ_ahxjKa1BPI3Q": {
    "name": "Invisible Empires",
@@ -92,7 +92,7 @@
      "link": "https://www.youtube.com/watch?v=2GwtxaE7TAU",
      "published": "2026-12-06T22:00:21+00:00",
      "thumb": "https://i3.ytimg.com/vi/2GwtxaE7TAU/hqdefault.jpg",
-     "views": 4
+     "views": 5
     },
     {
      "title": "Historia de Kimberly Clark: del Molino de Papel a Comprar Tylenol",
@@ -123,7 +123,7 @@
      "views": 2
     }
    ],
-   "fetchedAt": 1797082102927
+   "fetchedAt": 1797168503154
   },
   "UCofH-WClOiS0hPkilRgKgNg": {
    "name": "Lost Chapters",
@@ -133,21 +133,21 @@
      "link": "https://www.youtube.com/watch?v=_D5kUnPqHzE",
      "published": "2026-11-28T14:30:28+00:00",
      "thumb": "https://i4.ytimg.com/vi/_D5kUnPqHzE/hqdefault.jpg",
-     "views": 10
+     "views": 11
     },
     {
      "title": "The Anatomy of Silence: Decoding the Indus Script",
      "link": "https://www.youtube.com/watch?v=VoH1XqQ_OaE",
      "published": "2026-11-27T14:30:24+00:00",
      "thumb": "https://i3.ytimg.com/vi/VoH1XqQ_OaE/hqdefault.jpg",
-     "views": 5
+     "views": 6
     },
     {
      "title": "The Escalation of a Myth: The True Story of El Dorado",
      "link": "https://www.youtube.com/watch?v=aqhtgizfIpY",
      "published": "2026-11-27T14:30:04+00:00",
      "thumb": "https://i2.ytimg.com/vi/aqhtgizfIpY/hqdefault.jpg",
-     "views": 5
+     "views": 6
     },
     {
      "title": "Peasants' Revolt 1381 — When England's Peasants Stormed London",
@@ -185,24 +185,31 @@
      "views": 2
     }
    ],
-   "fetchedAt": 1797082103905
+   "fetchedAt": 1797168504023
   },
   "UCSP5logpZlbjlj-ROsLoLEA": {
    "name": "Sampoorn Itihas",
    "videos": [
     {
+     "title": "UAE Inside Oman Inside the UAE",
+     "link": "https://www.youtube.com/shorts/ln7W1m0ioxo",
+     "published": "2026-12-13T00:30:17+00:00",
+     "thumb": "https://i1.ytimg.com/vi/ln7W1m0ioxo/hqdefault.jpg",
+     "views": 159
+    },
+    {
      "title": "The World's Shortest Border Is Only 85 Metres Long",
      "link": "https://www.youtube.com/shorts/J0S-3TS7ux4",
      "published": "2026-12-12T00:30:25+00:00",
      "thumb": "https://i3.ytimg.com/vi/J0S-3TS7ux4/hqdefault.jpg",
-     "views": 75
+     "views": 92
     },
     {
      "title": "The Railway That Cut Germany Into 5 Islands",
      "link": "https://www.youtube.com/shorts/04PHYeSvHOs",
      "published": "2026-12-11T00:30:26+00:00",
      "thumb": "https://i1.ytimg.com/vi/04PHYeSvHOs/hqdefault.jpg",
-     "views": 112
+     "views": 114
     },
     {
      "title": "The Island That Changes Country Every 6 Months",
@@ -216,7 +223,7 @@
      "link": "https://www.youtube.com/shorts/Vt5CNv5SdHc",
      "published": "2026-12-09T00:30:20+00:00",
      "thumb": "https://i3.ytimg.com/vi/Vt5CNv5SdHc/hqdefault.jpg",
-     "views": 1055
+     "views": 1057
     },
     {
      "title": "France's Longest Border Is in the Amazon",
@@ -238,26 +245,26 @@
      "published": "2026-12-08T00:30:18+00:00",
      "thumb": "https://i3.ytimg.com/vi/6wZ-p-Skd_Y/hqdefault.jpg",
      "views": 177
-    },
-    {
-     "title": "Bir Tawil: The Land No Country Wants",
-     "link": "https://www.youtube.com/shorts/dAbcWOQOxR0",
-     "published": "2026-12-07T00:30:36+00:00",
-     "thumb": "https://i1.ytimg.com/vi/dAbcWOQOxR0/hqdefault.jpg",
-     "views": 262
     }
    ],
-   "fetchedAt": 1797082104919
+   "fetchedAt": 1797168505003
   },
   "UCoUlpDSqRha6LFGOdXy0kqQ": {
    "name": "Apex Depths",
    "videos": [
     {
+     "title": "Why You'd Never Want To Meet An Anglerfish",
+     "link": "https://www.youtube.com/watch?v=hCTOkc7Glcg",
+     "published": "2026-12-12T14:30:35+00:00",
+     "thumb": "https://i1.ytimg.com/vi/hCTOkc7Glcg/hqdefault.jpg",
+     "views": 18
+    },
+    {
      "title": "Why You'd Never Want To Meet A Piranha",
      "link": "https://www.youtube.com/watch?v=o-wiDoYO1Zs",
      "published": "2026-12-09T14:30:37+00:00",
      "thumb": "https://i4.ytimg.com/vi/o-wiDoYO1Zs/hqdefault.jpg",
-     "views": 41
+     "views": 51
     },
     {
      "title": "Why You'd Never Want To Meet A Sea Snake",
@@ -271,7 +278,7 @@
      "link": "https://www.youtube.com/watch?v=EPT9lkoDIqQ",
      "published": "2026-12-07T14:30:36+00:00",
      "thumb": "https://i2.ytimg.com/vi/EPT9lkoDIqQ/hqdefault.jpg",
-     "views": 44
+     "views": 46
     },
     {
      "title": "Why You'd Never Want To Meet A Lionfish",
@@ -300,16 +307,9 @@
      "published": "2026-12-01T14:30:31+00:00",
      "thumb": "https://i2.ytimg.com/vi/y3KkIQHy6fE/hqdefault.jpg",
      "views": 48
-    },
-    {
-     "title": "Why You'd Never Want To Meet A Moray Eel",
-     "link": "https://www.youtube.com/watch?v=wAA6yxjx50g",
-     "published": "2026-11-29T14:30:23+00:00",
-     "thumb": "https://i4.ytimg.com/vi/wAA6yxjx50g/hqdefault.jpg",
-     "views": 62
     }
    ],
-   "fetchedAt": 1797082105876
+   "fetchedAt": 1797168505869
   },
   "UCmWqX8VwfWmtlxZIOnSLsLw": {
    "name": "Space Files",
@@ -371,7 +371,7 @@
      "views": 0
     }
    ],
-   "fetchedAt": 1797082106763
+   "fetchedAt": 1797168506854
   },
   "UC47DLUlNUFv2UK2daslvtgw": {
    "name": "Stick & Shadow",
@@ -381,7 +381,7 @@
      "link": "https://www.youtube.com/watch?v=YN-hiIdM26k",
      "published": "2026-12-08T20:08:05+00:00",
      "thumb": "https://i2.ytimg.com/vi/YN-hiIdM26k/hqdefault.jpg",
-     "views": 12
+     "views": 13
     },
     {
      "title": "Google Gemini Ke 7 Features Jo Koi Nahi Batata — Full Tutorial Urdu/Hindi",
@@ -391,11 +391,18 @@
      "views": 6
     }
    ],
-   "fetchedAt": 1797082107688
+   "fetchedAt": 1797168507788
   },
   "UC64QD7XTKTJV_jEi88h_5MQ": {
    "name": "Wahlly-Gamer",
    "videos": [
+    {
+     "title": "GTA 6 Doing Donuts — Jason Drifts the Blue Sports Car! 🌀💨",
+     "link": "https://www.youtube.com/shorts/DYks8_VT7wI",
+     "published": "2026-12-12T14:30:04+00:00",
+     "thumb": "https://i1.ytimg.com/vi/DYks8_VT7wI/hqdefault.jpg",
+     "views": 559
+    },
     {
      "title": "GTA 6 Dusty Getaway — Jason Hops In and Speeds Off! 💨",
      "link": "https://www.youtube.com/shorts/mHbuhAioJnw",
@@ -444,26 +451,26 @@
      "published": "2026-12-02T14:49:42+00:00",
      "thumb": "https://i2.ytimg.com/vi/-htW7ilV0JM/hqdefault.jpg",
      "views": 1160
-    },
-    {
-     "title": "GTA 6 Pickup Truck Carjack — Jason Steals a Truck in Broad Daylight! 🛻",
-     "link": "https://www.youtube.com/shorts/qYfjN6tdW-E",
-     "published": "2026-12-02T09:34:49+00:00",
-     "thumb": "https://i2.ytimg.com/vi/qYfjN6tdW-E/hqdefault.jpg",
-     "views": 897
     }
    ],
-   "fetchedAt": 1797082108405
+   "fetchedAt": 1797168508722
   },
   "UC223qUa4I5EdoCm_pqEHLGA": {
    "name": "Muscle Map",
    "videos": [
     {
+     "title": "Day 35/100 — STEP-UPS 💪 | Muscle Map",
+     "link": "https://www.youtube.com/shorts/w4JIzDHHo4A",
+     "published": "2026-12-12T13:46:04+00:00",
+     "thumb": "https://i4.ytimg.com/vi/w4JIzDHHo4A/hqdefault.jpg",
+     "views": 53
+    },
+    {
      "title": "Day 34/100 — Seated Cable Row 💪 | Muscle Map",
      "link": "https://www.youtube.com/shorts/vNmnplU7PFs",
      "published": "2026-12-08T08:00:20+00:00",
      "thumb": "https://i3.ytimg.com/vi/vNmnplU7PFs/hqdefault.jpg",
-     "views": 122
+     "views": 123
     },
     {
      "title": "Day 33/100 — DIPS 💪 | Muscle Map",
@@ -506,16 +513,9 @@
      "published": "2026-11-28T08:00:35+00:00",
      "thumb": "https://i1.ytimg.com/vi/H4pqu080qsg/hqdefault.jpg",
      "views": 434
-    },
-    {
-     "title": "Day 27/100 — Bulgarian Split Squat 💪 | Muscle Map",
-     "link": "https://www.youtube.com/shorts/zk7IOBi7Fys",
-     "published": "2026-11-27T14:15:08+00:00",
-     "thumb": "https://i3.ytimg.com/vi/zk7IOBi7Fys/hqdefault.jpg",
-     "views": 423
     }
    ],
-   "fetchedAt": 1797082109520
+   "fetchedAt": 1797168509519
   },
   "UCPNPUvkvuTx7rVVvbJKYLew": {
    "name": "TeeliToonz",
@@ -546,7 +546,7 @@
      "link": "https://www.youtube.com/shorts/61t3-NI6-78",
      "published": "2026-11-24T14:19:36+00:00",
      "thumb": "https://i3.ytimg.com/vi/61t3-NI6-78/hqdefault.jpg",
-     "views": 2
+     "views": 3
     },
     {
      "title": "Thor: Ragnarok — Thor vs Hulk 🔥",
@@ -577,7 +577,7 @@
      "views": 2
     }
    ],
-   "fetchedAt": 1797082110380
+   "fetchedAt": 1797168510429
   }
  }
 }
