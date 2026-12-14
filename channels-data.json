@@ -1,29 +1,43 @@
 {
- "updatedAt": "2026-12-13T13:28:21.355855+00:00",
+ "updatedAt": "2026-12-14T13:28:20.787941+00:00",
  "channels": {
   "UC0muN9k-ye9io1iKFdYXK6A": {
    "name": "Cinematic Realms",
    "videos": [
     {
+     "title": "Chaplin FED His Trapped Boss Lunch! 😱 | Modern Times (1936)",
+     "link": "https://www.youtube.com/shorts/CJ4jP5hc3rQ",
+     "published": "2026-12-14T11:16:27+00:00",
+     "thumb": "https://i4.ytimg.com/vi/CJ4jP5hc3rQ/hqdefault.jpg",
+     "views": 2
+    },
+    {
+     "title": "MrBeast 100 Days Trapped — Split Or STEAL $359,899?!",
+     "link": "https://www.youtube.com/shorts/5KEBTDy-OyQ",
+     "published": "2026-12-13T15:46:06+00:00",
+     "thumb": "https://i2.ytimg.com/vi/5KEBTDy-OyQ/hqdefault.jpg",
+     "views": 9
+    },
+    {
      "title": "Mr Bean Turned Lunch Into A RACE! 😱 | Classic Mr Bean",
      "link": "https://www.youtube.com/shorts/8iUpjDMjX6w",
      "published": "2026-12-12T15:46:18+00:00",
      "thumb": "https://i1.ytimg.com/vi/8iUpjDMjX6w/hqdefault.jpg",
-     "views": 5
+     "views": 9
     },
     {
      "title": "Elisa Lam Elevator Footage: What Happened?",
      "link": "https://www.youtube.com/shorts/bOJufXFSpxk",
      "published": "2026-12-11T14:00:32+00:00",
      "thumb": "https://i3.ytimg.com/vi/bOJufXFSpxk/hqdefault.jpg",
-     "views": 2
+     "views": 3
     },
     {
      "title": "Tony Stark Built The IRON MAN Suit On Himself! 😱 | Iron Man (2008)",
      "link": "https://www.youtube.com/shorts/As4VQ0jPivE",
      "published": "2026-12-11T12:42:13+00:00",
      "thumb": "https://i2.ytimg.com/vi/As4VQ0jPivE/hqdefault.jpg",
-     "views": 95
+     "views": 99
     },
     {
      "title": "The Kid Made PANCAKES For Chaplin! 😱 | The Kid (1921)",
@@ -37,7 +51,7 @@
      "link": "https://www.youtube.com/shorts/u2pRX_Q7Kmg",
      "published": "2026-12-11T05:44:33+00:00",
      "thumb": "https://i2.ytimg.com/vi/u2pRX_Q7Kmg/hqdefault.jpg",
-     "views": 86
+     "views": 89
     },
     {
      "title": "Mr Bean Changed At The Beach WITHOUT Undressing! 😱 | Classic Mr Bean",
@@ -45,23 +59,9 @@
      "published": "2026-12-11T02:10:13+00:00",
      "thumb": "https://i1.ytimg.com/vi/X7FH_8SPbgo/hqdefault.jpg",
      "views": 1
-    },
-    {
-     "title": "She Can SEE Now... But WHO Is He? 😢 | City Lights (1931)",
-     "link": "https://www.youtube.com/shorts/39_j72N8t5I",
-     "published": "2026-12-10T15:59:27+00:00",
-     "thumb": "https://i4.ytimg.com/vi/39_j72N8t5I/hqdefault.jpg",
-     "views": 27
-    },
-    {
-     "title": "MrBeast Sent A REAL Train Into A Giant Pit! 😱",
-     "link": "https://www.youtube.com/shorts/dicTxex37V4",
-     "published": "2026-12-10T13:27:09+00:00",
-     "thumb": "https://i1.ytimg.com/vi/dicTxex37V4/hqdefault.jpg",
-     "views": 24
     }
    ],
-   "fetchedAt": 1797168502496
+   "fetchedAt": 1797254901835
   },
   "UCVWdAu0wzQ_ahxjKa1BPI3Q": {
    "name": "Invisible Empires",
@@ -113,7 +113,7 @@
      "link": "https://www.youtube.com/watch?v=-sNcc4aGu-A",
      "published": "2026-12-02T22:00:04+00:00",
      "thumb": "https://i2.ytimg.com/vi/-sNcc4aGu-A/hqdefault.jpg",
-     "views": 41
+     "views": 43
     },
     {
      "title": "Historia de Tiendas 3B: de 1 tienda a 3,765 y aun así perdió dinero",
@@ -123,7 +123,7 @@
      "views": 2
     }
    ],
-   "fetchedAt": 1797168503154
+   "fetchedAt": 1797254902556
   },
   "UCofH-WClOiS0hPkilRgKgNg": {
    "name": "Lost Chapters",
@@ -185,31 +185,38 @@
      "views": 2
     }
    ],
-   "fetchedAt": 1797168504023
+   "fetchedAt": 1797254903456
   },
   "UCSP5logpZlbjlj-ROsLoLEA": {
    "name": "Sampoorn Itihas",
    "videos": [
     {
+     "title": "Germany Inside Switzerland Pays in Swiss Francs",
+     "link": "https://www.youtube.com/shorts/eshwQJfrXmI",
+     "published": "2026-12-14T00:30:20+00:00",
+     "thumb": "https://i2.ytimg.com/vi/eshwQJfrXmI/hqdefault.jpg",
+     "views": 141
+    },
+    {
      "title": "UAE Inside Oman Inside the UAE",
      "link": "https://www.youtube.com/shorts/ln7W1m0ioxo",
      "published": "2026-12-13T00:30:17+00:00",
      "thumb": "https://i1.ytimg.com/vi/ln7W1m0ioxo/hqdefault.jpg",
-     "views": 159
+     "views": 219
     },
     {
      "title": "The World's Shortest Border Is Only 85 Metres Long",
      "link": "https://www.youtube.com/shorts/J0S-3TS7ux4",
      "published": "2026-12-12T00:30:25+00:00",
      "thumb": "https://i3.ytimg.com/vi/J0S-3TS7ux4/hqdefault.jpg",
-     "views": 92
+     "views": 96
     },
     {
      "title": "The Railway That Cut Germany Into 5 Islands",
      "link": "https://www.youtube.com/shorts/04PHYeSvHOs",
      "published": "2026-12-11T00:30:26+00:00",
      "thumb": "https://i1.ytimg.com/vi/04PHYeSvHOs/hqdefault.jpg",
-     "views": 114
+     "views": 113
     },
     {
      "title": "The Island That Changes Country Every 6 Months",
@@ -238,16 +245,9 @@
      "published": "2026-12-08T00:30:27+00:00",
      "thumb": "https://i1.ytimg.com/vi/l3nSRsgDTgg/hqdefault.jpg",
      "views": 127
-    },
-    {
-     "title": "The Italian Town Trapped Inside Switzerland",
-     "link": "https://www.youtube.com/shorts/6wZ-p-Skd_Y",
-     "published": "2026-12-08T00:30:18+00:00",
-     "thumb": "https://i3.ytimg.com/vi/6wZ-p-Skd_Y/hqdefault.jpg",
-     "views": 177
     }
    ],
-   "fetchedAt": 1797168505003
+   "fetchedAt": 1797254904203
   },
   "UCoUlpDSqRha6LFGOdXy0kqQ": {
    "name": "Apex Depths",
@@ -257,21 +257,21 @@
      "link": "https://www.youtube.com/watch?v=hCTOkc7Glcg",
      "published": "2026-12-12T14:30:35+00:00",
      "thumb": "https://i1.ytimg.com/vi/hCTOkc7Glcg/hqdefault.jpg",
-     "views": 18
+     "views": 20
     },
     {
      "title": "Why You'd Never Want To Meet A Piranha",
      "link": "https://www.youtube.com/watch?v=o-wiDoYO1Zs",
      "published": "2026-12-09T14:30:37+00:00",
      "thumb": "https://i4.ytimg.com/vi/o-wiDoYO1Zs/hqdefault.jpg",
-     "views": 51
+     "views": 52
     },
     {
      "title": "Why You'd Never Want To Meet A Sea Snake",
      "link": "https://www.youtube.com/watch?v=1uFGa75fIhQ",
      "published": "2026-12-08T14:30:17+00:00",
      "thumb": "https://i2.ytimg.com/vi/1uFGa75fIhQ/hqdefault.jpg",
-     "views": 1
+     "views": 2
     },
     {
      "title": "Why You'd Never Want To Meet A Thresher Shark",
@@ -309,7 +309,7 @@
      "views": 48
     }
    ],
-   "fetchedAt": 1797168505869
+   "fetchedAt": 1797254905283
   },
   "UCmWqX8VwfWmtlxZIOnSLsLw": {
    "name": "Space Files",
@@ -371,7 +371,7 @@
      "views": 0
     }
    ],
-   "fetchedAt": 1797168506854
+   "fetchedAt": 1797254906302
   },
   "UC47DLUlNUFv2UK2daslvtgw": {
    "name": "Stick & Shadow",
@@ -381,7 +381,7 @@
      "link": "https://www.youtube.com/watch?v=YN-hiIdM26k",
      "published": "2026-12-08T20:08:05+00:00",
      "thumb": "https://i2.ytimg.com/vi/YN-hiIdM26k/hqdefault.jpg",
-     "views": 13
+     "views": 17
     },
     {
      "title": "Google Gemini Ke 7 Features Jo Koi Nahi Batata — Full Tutorial Urdu/Hindi",
@@ -391,7 +391,7 @@
      "views": 6
     }
    ],
-   "fetchedAt": 1797168507788
+   "fetchedAt": 1797254907242
   },
   "UC64QD7XTKTJV_jEi88h_5MQ": {
    "name": "Wahlly-Gamer",
@@ -401,7 +401,7 @@
      "link": "https://www.youtube.com/shorts/DYks8_VT7wI",
      "published": "2026-12-12T14:30:04+00:00",
      "thumb": "https://i1.ytimg.com/vi/DYks8_VT7wI/hqdefault.jpg",
-     "views": 559
+     "views": 645
     },
     {
      "title": "GTA 6 Dusty Getaway — Jason Hops In and Speeds Off! 💨",
@@ -453,7 +453,7 @@
      "views": 1160
     }
    ],
-   "fetchedAt": 1797168508722
+   "fetchedAt": 1797254908125
   },
   "UC223qUa4I5EdoCm_pqEHLGA": {
    "name": "Muscle Map",
@@ -463,14 +463,14 @@
      "link": "https://www.youtube.com/shorts/w4JIzDHHo4A",
      "published": "2026-12-12T13:46:04+00:00",
      "thumb": "https://i4.ytimg.com/vi/w4JIzDHHo4A/hqdefault.jpg",
-     "views": 53
+     "views": 69
     },
     {
      "title": "Day 34/100 — Seated Cable Row 💪 | Muscle Map",
      "link": "https://www.youtube.com/shorts/vNmnplU7PFs",
      "published": "2026-12-08T08:00:20+00:00",
      "thumb": "https://i3.ytimg.com/vi/vNmnplU7PFs/hqdefault.jpg",
-     "views": 123
+     "views": 125
     },
     {
      "title": "Day 33/100 — DIPS 💪 | Muscle Map",
@@ -512,10 +512,10 @@
      "link": "https://www.youtube.com/shorts/H4pqu080qsg",
      "published": "2026-11-28T08:00:35+00:00",
      "thumb": "https://i1.ytimg.com/vi/H4pqu080qsg/hqdefault.jpg",
-     "views": 434
+     "views": 435
     }
    ],
-   "fetchedAt": 1797168509519
+   "fetchedAt": 1797254909062
   },
   "UCPNPUvkvuTx7rVVvbJKYLew": {
    "name": "TeeliToonz",
@@ -577,7 +577,7 @@
      "views": 2
     }
    ],
-   "fetchedAt": 1797168510429
+   "fetchedAt": 1797254909945
   }
  }
 }
