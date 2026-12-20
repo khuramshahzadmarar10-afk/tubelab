@@ -1,9 +1,16 @@
 {
- "updatedAt": "2026-12-19T13:28:28.849360+00:00",
+ "updatedAt": "2026-12-20T13:28:27.667280+00:00",
  "channels": {
   "UC0muN9k-ye9io1iKFdYXK6A": {
    "name": "Cinematic Realms",
    "videos": [
+    {
+     "title": "What Was the Beast of Gevaudan? 98 Partly Eaten 🔍",
+     "link": "https://www.youtube.com/shorts/bY2FANkLEoU",
+     "published": "2026-12-19T14:00:28+00:00",
+     "thumb": "https://i3.ytimg.com/vi/bY2FANkLEoU/hqdefault.jpg",
+     "views": 0
+    },
     {
      "title": "Avengers Doomsday vs Dune Part Three: Rs 250 Crore Advance Booking vs IMAX | Dunesday Explained",
      "link": "https://www.youtube.com/watch?v=yDSFnPh5dDU",
@@ -23,45 +30,38 @@
      "link": "https://www.youtube.com/shorts/4B9PTKPVQB0",
      "published": "2026-12-17T12:22:41+00:00",
      "thumb": "https://i1.ytimg.com/vi/4B9PTKPVQB0/hqdefault.jpg",
-     "views": 31
+     "views": 36
     },
     {
      "title": "Mr Bean Added a T-REX To Christmas! 😱 | Classic Mr Bean",
      "link": "https://www.youtube.com/shorts/VUGfmMmy2JI",
      "published": "2026-12-17T09:16:30+00:00",
      "thumb": "https://i3.ytimg.com/vi/VUGfmMmy2JI/hqdefault.jpg",
-     "views": 54
+     "views": 55
     },
     {
      "title": "His Ship SANK... He Stepped Off Like a KING! 😱 | Jack Sparrow",
      "link": "https://www.youtube.com/shorts/xASnN5f-2FY",
      "published": "2026-12-17T05:19:09+00:00",
      "thumb": "https://i1.ytimg.com/vi/xASnN5f-2FY/hqdefault.jpg",
-     "views": 47
+     "views": 49
     },
     {
      "title": "The Kid BROKE Windows... Chaplin Got PAID! 😱 | The Kid (1921)",
      "link": "https://www.youtube.com/shorts/F2qZ1B-iyug",
      "published": "2026-12-17T01:42:44+00:00",
      "thumb": "https://i3.ytimg.com/vi/F2qZ1B-iyug/hqdefault.jpg",
-     "views": 8
+     "views": 10
     },
     {
      "title": "MrBeast Last To Leave Circle — FIRST Out Won A Brand New CAR! 😱",
      "link": "https://www.youtube.com/shorts/JNWifVZzxCY",
      "published": "2026-12-17T00:01:35+00:00",
      "thumb": "https://i3.ytimg.com/vi/JNWifVZzxCY/hqdefault.jpg",
-     "views": 86
-    },
-    {
-     "title": "Giant Hand Fixes Tiny World Problems! 😱",
-     "link": "https://www.youtube.com/shorts/EktjkUimTZA",
-     "published": "2026-12-16T18:50:22+00:00",
-     "thumb": "https://i2.ytimg.com/vi/EktjkUimTZA/hqdefault.jpg",
-     "views": 1
+     "views": 90
     }
    ],
-   "fetchedAt": 1797686909752
+   "fetchedAt": 1797773308561
   },
   "UCVWdAu0wzQ_ahxjKa1BPI3Q": {
    "name": "Invisible Empires",
@@ -71,14 +71,14 @@
      "link": "https://www.youtube.com/watch?v=WdW2FNfR6aA",
      "published": "2026-12-09T22:00:04+00:00",
      "thumb": "https://i4.ytimg.com/vi/WdW2FNfR6aA/hqdefault.jpg",
-     "views": 2
+     "views": 3
     },
     {
      "title": "Tres Hermanos, Seis Trabajadores y las Botas de Las Vegas",
      "link": "https://www.youtube.com/watch?v=28-sahXo_T0",
      "published": "2026-12-08T22:00:22+00:00",
      "thumb": "https://i3.ytimg.com/vi/28-sahXo_T0/hqdefault.jpg",
-     "views": 36
+     "views": 37
     },
     {
      "title": "Historia de El Puerto de Liverpool: De Cajón a Medio Nordstrom",
@@ -106,7 +106,7 @@
      "link": "https://www.youtube.com/watch?v=BC8ulcHlLx0",
      "published": "2026-12-03T22:00:36+00:00",
      "thumb": "https://i3.ytimg.com/vi/BC8ulcHlLx0/hqdefault.jpg",
-     "views": 24
+     "views": 27
     },
     {
      "title": "La Historia de Bafar: del Cuarto 4x2 a los 1,200 Millones",
@@ -120,10 +120,10 @@
      "link": "https://www.youtube.com/watch?v=N4ii_ikiEE8",
      "published": "2026-12-01T22:00:37+00:00",
      "thumb": "https://i3.ytimg.com/vi/N4ii_ikiEE8/hqdefault.jpg",
-     "views": 2
+     "views": 3
     }
    ],
-   "fetchedAt": 1797686910600
+   "fetchedAt": 1797773310003
   },
   "UCofH-WClOiS0hPkilRgKgNg": {
    "name": "Lost Chapters",
@@ -185,24 +185,31 @@
      "views": 2
     }
    ],
-   "fetchedAt": 1797686911257
+   "fetchedAt": 1797773310845
   },
   "UCSP5logpZlbjlj-ROsLoLEA": {
    "name": "Sampoorn Itihas",
    "videos": [
     {
+     "title": "Four Countries Almost Meet Here — They Miss by 150 Metres",
+     "link": "https://www.youtube.com/shorts/TzAKMUK1pjs",
+     "published": "2026-12-20T00:30:21+00:00",
+     "thumb": "https://i1.ytimg.com/vi/TzAKMUK1pjs/hqdefault.jpg",
+     "views": 90
+    },
+    {
      "title": "This Road Drove Into Russia With No Passport — The Saatse Boot",
      "link": "https://www.youtube.com/shorts/gCQ18sp40Ng",
      "published": "2026-12-19T00:30:11+00:00",
      "thumb": "https://i4.ytimg.com/vi/gCQ18sp40Ng/hqdefault.jpg",
-     "views": 37
+     "views": 65
     },
     {
      "title": "India Inside Bangladesh Inside India: The 162 Enclaves",
      "link": "https://www.youtube.com/shorts/XQBSIaq-QJU",
      "published": "2026-12-18T00:30:16+00:00",
      "thumb": "https://i1.ytimg.com/vi/XQBSIaq-QJU/hqdefault.jpg",
-     "views": 89
+     "views": 92
     },
     {
      "title": "The Austrian Village Joined to Austria by One Point",
@@ -238,16 +245,9 @@
      "published": "2026-12-14T00:30:20+00:00",
      "thumb": "https://i2.ytimg.com/vi/eshwQJfrXmI/hqdefault.jpg",
      "views": 243
-    },
-    {
-     "title": "UAE Inside Oman Inside the UAE",
-     "link": "https://www.youtube.com/shorts/ln7W1m0ioxo",
-     "published": "2026-12-13T00:30:17+00:00",
-     "thumb": "https://i1.ytimg.com/vi/ln7W1m0ioxo/hqdefault.jpg",
-     "views": 277
     }
    ],
-   "fetchedAt": 1797686912161
+   "fetchedAt": 1797773311806
   },
   "UCoUlpDSqRha6LFGOdXy0kqQ": {
    "name": "Apex Depths",
@@ -264,21 +264,21 @@
      "link": "https://www.youtube.com/watch?v=hCTOkc7Glcg",
      "published": "2026-12-12T14:30:35+00:00",
      "thumb": "https://i1.ytimg.com/vi/hCTOkc7Glcg/hqdefault.jpg",
-     "views": 25
+     "views": 26
     },
     {
      "title": "Why You'd Never Want To Meet A Piranha",
      "link": "https://www.youtube.com/watch?v=o-wiDoYO1Zs",
      "published": "2026-12-09T14:30:37+00:00",
      "thumb": "https://i4.ytimg.com/vi/o-wiDoYO1Zs/hqdefault.jpg",
-     "views": 54
+     "views": 55
     },
     {
      "title": "Why You'd Never Want To Meet A Sea Snake",
      "link": "https://www.youtube.com/watch?v=1uFGa75fIhQ",
      "published": "2026-12-08T14:30:17+00:00",
      "thumb": "https://i2.ytimg.com/vi/1uFGa75fIhQ/hqdefault.jpg",
-     "views": 2
+     "views": 3
     },
     {
      "title": "Why You'd Never Want To Meet A Thresher Shark",
@@ -309,7 +309,7 @@
      "views": 32
     }
    ],
-   "fetchedAt": 1797686913109
+   "fetchedAt": 1797773312816
   },
   "UCmWqX8VwfWmtlxZIOnSLsLw": {
    "name": "Space Files",
@@ -371,7 +371,7 @@
      "views": 0
     }
    ],
-   "fetchedAt": 1797686913988
+   "fetchedAt": 1797773313838
   },
   "UC47DLUlNUFv2UK2daslvtgw": {
    "name": "Stick & Shadow",
@@ -381,7 +381,7 @@
      "link": "https://www.youtube.com/watch?v=YN-hiIdM26k",
      "published": "2026-12-08T20:08:05+00:00",
      "thumb": "https://i2.ytimg.com/vi/YN-hiIdM26k/hqdefault.jpg",
-     "views": 36
+     "views": 40
     },
     {
      "title": "Google Gemini Ke 7 Features Jo Koi Nahi Batata — Full Tutorial Urdu/Hindi",
@@ -391,24 +391,38 @@
      "views": 6
     }
    ],
-   "fetchedAt": 1797686914631
+   "fetchedAt": 1797773314667
   },
   "UC64QD7XTKTJV_jEi88h_5MQ": {
    "name": "Wahlly-Gamer",
    "videos": [
     {
+     "title": "GTA 6 Gameplay — Jason Drives Past Police on the Ocean Bridge! 🚓🔥",
+     "link": "https://www.youtube.com/shorts/YnVgD7hlL_A",
+     "published": "2026-12-20T01:18:53+00:00",
+     "thumb": "https://i2.ytimg.com/vi/YnVgD7hlL_A/hqdefault.jpg",
+     "views": 800
+    },
+    {
+     "title": "GTA 6 Free Roam Gameplay — Vice City Marina Looks INSANE! 😱",
+     "link": "https://www.youtube.com/shorts/j76SZkw-M9Y",
+     "published": "2026-12-19T14:29:06+00:00",
+     "thumb": "https://i3.ytimg.com/vi/j76SZkw-M9Y/hqdefault.jpg",
+     "views": 0
+    },
+    {
      "title": "GTA 6 Alligator Attack — Jason Fights a Gator on the Beach! 🐊",
      "link": "https://www.youtube.com/shorts/gTmSZmRmeI0",
      "published": "2026-12-19T01:20:47+00:00",
      "thumb": "https://i4.ytimg.com/vi/gTmSZmRmeI0/hqdefault.jpg",
-     "views": 1407
+     "views": 2631
     },
     {
      "title": "GTA 6 Beach Shop — Jason Buys a Bracelet in Vice City! 🛍️",
      "link": "https://www.youtube.com/shorts/MtWmGKVacqw",
      "published": "2026-12-18T14:36:29+00:00",
      "thumb": "https://i2.ytimg.com/vi/MtWmGKVacqw/hqdefault.jpg",
-     "views": 1
+     "views": 4
     },
     {
      "title": "GTA 6 Pay 'n' Spray — Jason Resprays the Blue Sports Car! 🎨🚗",
@@ -422,14 +436,14 @@
      "link": "https://www.youtube.com/shorts/uz_QlHNlYFw",
      "published": "2026-12-17T14:26:23+00:00",
      "thumb": "https://i2.ytimg.com/vi/uz_QlHNlYFw/hqdefault.jpg",
-     "views": 3
+     "views": 4
     },
     {
      "title": "GTA 6 Jet Ski Past a Yacht — Jason Rides Leonida Bay! 🛥️💨",
      "link": "https://www.youtube.com/shorts/LMT_RkLFwcw",
      "published": "2026-12-17T01:21:26+00:00",
      "thumb": "https://i1.ytimg.com/vi/LMT_RkLFwcw/hqdefault.jpg",
-     "views": 1058
+     "views": 1066
     },
     {
      "title": "GTA 6 Military Base Gate Crash — Jason Rams the Checkpoint! 🚨",
@@ -437,85 +451,71 @@
      "published": "2026-12-16T14:20:14+00:00",
      "thumb": "https://i3.ytimg.com/vi/vJmkY0jyq8M/hqdefault.jpg",
      "views": 4
-    },
-    {
-     "title": "GTA 6 Underwater Dive — Jason Swims Under the Ocean! 🤿",
-     "link": "https://www.youtube.com/shorts/mvvPP3EtNW8",
-     "published": "2026-12-16T01:14:29+00:00",
-     "thumb": "https://i2.ytimg.com/vi/mvvPP3EtNW8/hqdefault.jpg",
-     "views": 0
-    },
-    {
-     "title": "GTA 6 Beach Drift — Jason Slides the Sports Car on Sand! 🏖️💨",
-     "link": "https://www.youtube.com/shorts/Y6HXIk1888Q",
-     "published": "2026-12-15T14:22:23+00:00",
-     "thumb": "https://i2.ytimg.com/vi/Y6HXIk1888Q/hqdefault.jpg",
-     "views": 714
     }
    ],
-   "fetchedAt": 1797686915438
+   "fetchedAt": 1797773315677
   },
   "UC223qUa4I5EdoCm_pqEHLGA": {
    "name": "Muscle Map",
    "videos": [
     {
+     "title": "Day 41/100 — OVERHEAD PRESS 💪 | Muscle Map",
+     "link": "https://www.youtube.com/shorts/zVPOBejNI4M",
+     "published": "2026-12-19T14:15:01+00:00",
+     "thumb": "https://i3.ytimg.com/vi/zVPOBejNI4M/hqdefault.jpg",
+     "views": 1240
+    },
+    {
      "title": "Day 40/100 — DEAD BUG 💪 | Muscle Map",
      "link": "https://www.youtube.com/shorts/P3PxVWdnq84",
      "published": "2026-12-19T08:00:21+00:00",
      "thumb": "https://i1.ytimg.com/vi/P3PxVWdnq84/hqdefault.jpg",
-     "views": 13
+     "views": 30
     },
     {
      "title": "Day 39/100 — FRONT SQUAT 💪 | Muscle Map",
      "link": "https://www.youtube.com/shorts/Zy8CdU6CnoA",
      "published": "2026-12-18T08:00:25+00:00",
      "thumb": "https://i3.ytimg.com/vi/Zy8CdU6CnoA/hqdefault.jpg",
-     "views": 183
+     "views": 208
     },
     {
      "title": "Day 38/100 — T-BAR ROW 💪 | Muscle Map",
      "link": "https://www.youtube.com/shorts/vEwJaAZgdk8",
      "published": "2026-12-17T08:00:07+00:00",
      "thumb": "https://i3.ytimg.com/vi/vEwJaAZgdk8/hqdefault.jpg",
-     "views": 450
+     "views": 455
     },
     {
      "title": "Day 37/100 — BARBELL BENCH PRESS 💪 | Muscle Map",
      "link": "https://www.youtube.com/shorts/m4m_ydCddtA",
      "published": "2026-12-16T14:50:39+00:00",
      "thumb": "https://i2.ytimg.com/vi/m4m_ydCddtA/hqdefault.jpg",
-     "views": 242
+     "views": 246
     },
     {
      "title": "Day 36/100 — HANGING KNEE RAISE 💪 | Muscle Map",
      "link": "https://www.youtube.com/shorts/QqrxMOhC7TI",
      "published": "2026-12-16T08:00:33+00:00",
      "thumb": "https://i2.ytimg.com/vi/QqrxMOhC7TI/hqdefault.jpg",
-     "views": 944
+     "views": 946
     },
     {
      "title": "Day 35/100 — STEP-UPS 💪 | Muscle Map",
      "link": "https://www.youtube.com/shorts/w4JIzDHHo4A",
      "published": "2026-12-12T13:46:04+00:00",
      "thumb": "https://i4.ytimg.com/vi/w4JIzDHHo4A/hqdefault.jpg",
-     "views": 78
+     "views": 80
     },
     {
      "title": "Day 34/100 — Seated Cable Row 💪 | Muscle Map",
      "link": "https://www.youtube.com/shorts/vNmnplU7PFs",
      "published": "2026-12-08T08:00:20+00:00",
      "thumb": "https://i3.ytimg.com/vi/vNmnplU7PFs/hqdefault.jpg",
-     "views": 127
-    },
-    {
-     "title": "Day 33/100 — DIPS 💪 | Muscle Map",
-     "link": "https://www.youtube.com/shorts/dQC5WVEwEyI",
-     "published": "2026-12-02T14:15:38+00:00",
-     "thumb": "https://i1.ytimg.com/vi/dQC5WVEwEyI/hqdefault.jpg",
-     "views": 341
+     "views": 129
     }
    ],
-   "fetchedAt": 1797686916304
+   "fetchedAt": 1797773316693
   },
   "UCPNPUvkvuTx7rVVvbJKYLew": {
    "name": "TeeliToonz",
@@ -577,7 +577,7 @@
      "views": 2
     }
    ],
-   "fetchedAt": 1797686917188
+   "fetchedAt": 1797773317546
   }
  }
 }
