@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T13:28:27.667280+00:00",
+ "updatedAt": "2026-12-21T13:28:26.485902+00:00",
  "channels": {
   "UC0muN9k-ye9io1iKFdYXK6A": {
    "name": "Cinematic Realms",
@@ -9,7 +9,7 @@
      "link": "https://www.youtube.com/shorts/bY2FANkLEoU",
      "published": "2026-12-19T14:00:28+00:00",
      "thumb": "https://i3.ytimg.com/vi/bY2FANkLEoU/hqdefault.jpg",
-     "views": 0
+     "views": 3
     },
     {
      "title": "Avengers Doomsday vs Dune Part Three: Rs 250 Crore Advance Booking vs IMAX | Dunesday Explained",
@@ -30,14 +30,14 @@
      "link": "https://www.youtube.com/shorts/4B9PTKPVQB0",
      "published": "2026-12-17T12:22:41+00:00",
      "thumb": "https://i1.ytimg.com/vi/4B9PTKPVQB0/hqdefault.jpg",
-     "views": 36
+     "views": 42
     },
     {
      "title": "Mr Bean Added a T-REX To Christmas! 😱 | Classic Mr Bean",
      "link": "https://www.youtube.com/shorts/VUGfmMmy2JI",
      "published": "2026-12-17T09:16:30+00:00",
      "thumb": "https://i3.ytimg.com/vi/VUGfmMmy2JI/hqdefault.jpg",
-     "views": 55
+     "views": 57
     },
     {
      "title": "His Ship SANK... He Stepped Off Like a KING! 😱 | Jack Sparrow",
@@ -51,17 +51,17 @@
      "link": "https://www.youtube.com/shorts/F2qZ1B-iyug",
      "published": "2026-12-17T01:42:44+00:00",
      "thumb": "https://i3.ytimg.com/vi/F2qZ1B-iyug/hqdefault.jpg",
-     "views": 10
+     "views": 16
     },
     {
      "title": "MrBeast Last To Leave Circle — FIRST Out Won A Brand New CAR! 😱",
      "link": "https://www.youtube.com/shorts/JNWifVZzxCY",
      "published": "2026-12-17T00:01:35+00:00",
      "thumb": "https://i3.ytimg.com/vi/JNWifVZzxCY/hqdefault.jpg",
-     "views": 90
+     "views": 97
     }
    ],
-   "fetchedAt": 1797773308561
+   "fetchedAt": 1797859707538
   },
   "UCVWdAu0wzQ_ahxjKa1BPI3Q": {
    "name": "Invisible Empires",
@@ -71,7 +71,7 @@
      "link": "https://www.youtube.com/watch?v=WdW2FNfR6aA",
      "published": "2026-12-09T22:00:04+00:00",
      "thumb": "https://i4.ytimg.com/vi/WdW2FNfR6aA/hqdefault.jpg",
-     "views": 3
+     "views": 5
     },
     {
      "title": "Tres Hermanos, Seis Trabajadores y las Botas de Las Vegas",
@@ -85,7 +85,7 @@
      "link": "https://www.youtube.com/watch?v=jlYZ_As77gI",
      "published": "2026-12-07T22:00:31+00:00",
      "thumb": "https://i3.ytimg.com/vi/jlYZ_As77gI/hqdefault.jpg",
-     "views": 9
+     "views": 11
     },
     {
      "title": "Historia de Pascual Boing: Los Obreros Que Se Quedaron Con Todo",
@@ -106,7 +106,7 @@
      "link": "https://www.youtube.com/watch?v=BC8ulcHlLx0",
      "published": "2026-12-03T22:00:36+00:00",
      "thumb": "https://i3.ytimg.com/vi/BC8ulcHlLx0/hqdefault.jpg",
-     "views": 27
+     "views": 28
     },
     {
      "title": "La Historia de Bafar: del Cuarto 4x2 a los 1,200 Millones",
@@ -123,7 +123,7 @@
      "views": 3
     }
    ],
-   "fetchedAt": 1797773310003
+   "fetchedAt": 1797859708705
   },
   "UCofH-WClOiS0hPkilRgKgNg": {
    "name": "Lost Chapters",
@@ -133,7 +133,7 @@
      "link": "https://www.youtube.com/watch?v=_D5kUnPqHzE",
      "published": "2026-11-28T14:30:28+00:00",
      "thumb": "https://i4.ytimg.com/vi/_D5kUnPqHzE/hqdefault.jpg",
-     "views": 17
+     "views": 19
     },
     {
      "title": "The Anatomy of Silence: Decoding the Indus Script",
@@ -182,27 +182,34 @@
      "link": "https://www.youtube.com/watch?v=1ZGZyILKRLU",
      "published": "2026-11-22T14:30:28+00:00",
      "thumb": "https://i2.ytimg.com/vi/1ZGZyILKRLU/hqdefault.jpg",
-     "views": 2
+     "views": 3
     }
    ],
-   "fetchedAt": 1797773310845
+   "fetchedAt": 1797859709539
   },
   "UCSP5logpZlbjlj-ROsLoLEA": {
    "name": "Sampoorn Itihas",
    "videos": [
     {
+     "title": "Bangladesh Rents This Road From India for 1 Taka a Year",
+     "link": "https://www.youtube.com/shorts/6vj8lKuKzos",
+     "published": "2026-12-21T00:30:11+00:00",
+     "thumb": "https://i3.ytimg.com/vi/6vj8lKuKzos/hqdefault.jpg",
+     "views": 62
+    },
+    {
      "title": "Four Countries Almost Meet Here — They Miss by 150 Metres",
      "link": "https://www.youtube.com/shorts/TzAKMUK1pjs",
      "published": "2026-12-20T00:30:21+00:00",
      "thumb": "https://i1.ytimg.com/vi/TzAKMUK1pjs/hqdefault.jpg",
-     "views": 90
+     "views": 138
     },
     {
      "title": "This Road Drove Into Russia With No Passport — The Saatse Boot",
      "link": "https://www.youtube.com/shorts/gCQ18sp40Ng",
      "published": "2026-12-19T00:30:11+00:00",
      "thumb": "https://i4.ytimg.com/vi/gCQ18sp40Ng/hqdefault.jpg",
-     "views": 65
+     "views": 78
     },
     {
      "title": "India Inside Bangladesh Inside India: The 162 Enclaves",
@@ -238,16 +245,9 @@
      "published": "2026-12-15T00:30:25+00:00",
      "thumb": "https://i2.ytimg.com/vi/yzBZyQ2u1oI/hqdefault.jpg",
      "views": 66
-    },
-    {
-     "title": "Germany Inside Switzerland Pays in Swiss Francs",
-     "link": "https://www.youtube.com/shorts/eshwQJfrXmI",
-     "published": "2026-12-14T00:30:20+00:00",
-     "thumb": "https://i2.ytimg.com/vi/eshwQJfrXmI/hqdefault.jpg",
-     "views": 243
     }
    ],
-   "fetchedAt": 1797773311806
+   "fetchedAt": 1797859710257
   },
   "UCoUlpDSqRha6LFGOdXy0kqQ": {
    "name": "Apex Depths",
@@ -309,7 +309,7 @@
      "views": 32
     }
    ],
-   "fetchedAt": 1797773312816
+   "fetchedAt": 1797859711119
   },
   "UCmWqX8VwfWmtlxZIOnSLsLw": {
    "name": "Space Files",
@@ -371,7 +371,7 @@
      "views": 0
     }
    ],
-   "fetchedAt": 1797773313838
+   "fetchedAt": 1797859712049
   },
   "UC47DLUlNUFv2UK2daslvtgw": {
    "name": "Stick & Shadow",
@@ -381,7 +381,7 @@
      "link": "https://www.youtube.com/watch?v=YN-hiIdM26k",
      "published": "2026-12-08T20:08:05+00:00",
      "thumb": "https://i2.ytimg.com/vi/YN-hiIdM26k/hqdefault.jpg",
-     "views": 40
+     "views": 45
     },
     {
      "title": "Google Gemini Ke 7 Features Jo Koi Nahi Batata — Full Tutorial Urdu/Hindi",
@@ -391,17 +391,24 @@
      "views": 6
     }
    ],
-   "fetchedAt": 1797773314667
+   "fetchedAt": 1797859712998
   },
   "UC64QD7XTKTJV_jEi88h_5MQ": {
    "name": "Wahlly-Gamer",
    "videos": [
     {
+     "title": "GTA 6 Gameplay — Jason Hits a Scooter & Escapes! 🛵💥",
+     "link": "https://www.youtube.com/shorts/gBjbqbt4fW4",
+     "published": "2026-12-20T14:22:03+00:00",
+     "thumb": "https://i4.ytimg.com/vi/gBjbqbt4fW4/hqdefault.jpg",
+     "views": 0
+    },
+    {
      "title": "GTA 6 Gameplay — Jason Drives Past Police on the Ocean Bridge! 🚓🔥",
      "link": "https://www.youtube.com/shorts/YnVgD7hlL_A",
      "published": "2026-12-20T01:18:53+00:00",
      "thumb": "https://i2.ytimg.com/vi/YnVgD7hlL_A/hqdefault.jpg",
-     "views": 800
+     "views": 1166
     },
     {
      "title": "GTA 6 Free Roam Gameplay — Vice City Marina Looks INSANE! 😱",
@@ -415,7 +422,7 @@
      "link": "https://www.youtube.com/shorts/gTmSZmRmeI0",
      "published": "2026-12-19T01:20:47+00:00",
      "thumb": "https://i4.ytimg.com/vi/gTmSZmRmeI0/hqdefault.jpg",
-     "views": 2631
+     "views": 3126
     },
     {
      "title": "GTA 6 Beach Shop — Jason Buys a Bracelet in Vice City! 🛍️",
@@ -443,48 +450,48 @@
      "link": "https://www.youtube.com/shorts/LMT_RkLFwcw",
      "published": "2026-12-17T01:21:26+00:00",
      "thumb": "https://i1.ytimg.com/vi/LMT_RkLFwcw/hqdefault.jpg",
-     "views": 1066
-    },
-    {
-     "title": "GTA 6 Military Base Gate Crash — Jason Rams the Checkpoint! 🚨",
-     "link": "https://www.youtube.com/shorts/vJmkY0jyq8M",
-     "published": "2026-12-16T14:20:14+00:00",
-     "thumb": "https://i3.ytimg.com/vi/vJmkY0jyq8M/hqdefault.jpg",
-     "views": 4
+     "views": 1068
     }
    ],
-   "fetchedAt": 1797773315677
+   "fetchedAt": 1797859713719
   },
   "UC223qUa4I5EdoCm_pqEHLGA": {
    "name": "Muscle Map",
    "videos": [
     {
+     "title": "Day 42/100 — HAMMER CURL 💪 | Muscle Map",
+     "link": "https://www.youtube.com/shorts/ldqcrOg_ViQ",
+     "published": "2026-12-21T08:00:32+00:00",
+     "thumb": "https://i1.ytimg.com/vi/ldqcrOg_ViQ/hqdefault.jpg",
+     "views": 5
+    },
+    {
      "title": "Day 41/100 — OVERHEAD PRESS 💪 | Muscle Map",
      "link": "https://www.youtube.com/shorts/zVPOBejNI4M",
      "published": "2026-12-19T14:15:01+00:00",
      "thumb": "https://i3.ytimg.com/vi/zVPOBejNI4M/hqdefault.jpg",
-     "views": 1240
+     "views": 1419
     },
     {
      "title": "Day 40/100 — DEAD BUG 💪 | Muscle Map",
      "link": "https://www.youtube.com/shorts/P3PxVWdnq84",
      "published": "2026-12-19T08:00:21+00:00",
      "thumb": "https://i1.ytimg.com/vi/P3PxVWdnq84/hqdefault.jpg",
-     "views": 30
+     "views": 56
     },
     {
      "title": "Day 39/100 — FRONT SQUAT 💪 | Muscle Map",
      "link": "https://www.youtube.com/shorts/Zy8CdU6CnoA",
      "published": "2026-12-18T08:00:25+00:00",
      "thumb": "https://i3.ytimg.com/vi/Zy8CdU6CnoA/hqdefault.jpg",
-     "views": 208
+     "views": 209
     },
     {
      "title": "Day 38/100 — T-BAR ROW 💪 | Muscle Map",
      "link": "https://www.youtube.com/shorts/vEwJaAZgdk8",
      "published": "2026-12-17T08:00:07+00:00",
      "thumb": "https://i3.ytimg.com/vi/vEwJaAZgdk8/hqdefault.jpg",
-     "views": 455
+     "views": 454
     },
     {
      "title": "Day 37/100 — BARBELL BENCH PRESS 💪 | Muscle Map",
@@ -498,7 +505,7 @@
      "link": "https://www.youtube.com/shorts/QqrxMOhC7TI",
      "published": "2026-12-16T08:00:33+00:00",
      "thumb": "https://i2.ytimg.com/vi/QqrxMOhC7TI/hqdefault.jpg",
-     "views": 946
+     "views": 947
     },
     {
      "title": "Day 35/100 — STEP-UPS 💪 | Muscle Map",
@@ -506,16 +513,9 @@
      "published": "2026-12-12T13:46:04+00:00",
      "thumb": "https://i4.ytimg.com/vi/w4JIzDHHo4A/hqdefault.jpg",
      "views": 80
-    },
-    {
-     "title": "Day 34/100 — Seated Cable Row 💪 | Muscle Map",
-     "link": "https://www.youtube.com/shorts/vNmnplU7PFs",
-     "published": "2026-12-08T08:00:20+00:00",
-     "thumb": "https://i3.ytimg.com/vi/vNmnplU7PFs/hqdefault.jpg",
-     "views": 129
     }
    ],
-   "fetchedAt": 1797773316693
+   "fetchedAt": 1797859714503
   },
   "UCPNPUvkvuTx7rVVvbJKYLew": {
    "name": "TeeliToonz",
@@ -577,7 +577,7 @@
      "views": 2
     }
    ],
-   "fetchedAt": 1797773317546
+   "fetchedAt": 1797859715359
   }
  }
 }
