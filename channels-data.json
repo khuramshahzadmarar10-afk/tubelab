@@ -1,9 +1,16 @@
 {
- "updatedAt": "2026-12-25T13:28:23.467490+00:00",
+ "updatedAt": "2026-12-26T13:28:23.387313+00:00",
  "channels": {
   "UC0muN9k-ye9io1iKFdYXK6A": {
    "name": "Cinematic Realms",
    "videos": [
+    {
+     "title": "Mr Bean Refused To Pay 16 Pounds! 😱 | Classic Mr Bean Car Park",
+     "link": "https://www.youtube.com/shorts/ZywGst2Qwxw",
+     "published": "2026-12-26T13:01:20+00:00",
+     "thumb": "https://i3.ytimg.com/vi/ZywGst2Qwxw/hqdefault.jpg",
+     "views": 3
+    },
     {
      "title": "The GIANT Threatened Chaplin... Big Mistake! 😱 | The Kid (1921)",
      "link": "https://www.youtube.com/shorts/Ds0GOvzDvj0",
@@ -16,35 +23,35 @@
      "link": "https://www.youtube.com/shorts/H0XYX3iDh1c",
      "published": "2026-12-22T14:58:42+00:00",
      "thumb": "https://i1.ytimg.com/vi/H0XYX3iDh1c/hqdefault.jpg",
-     "views": 54
+     "views": 57
     },
     {
      "title": "Who Was Kaspar Hauser? The Boy With No Past 🔍",
      "link": "https://www.youtube.com/shorts/mkDF4iBrCOQ",
      "published": "2026-12-22T14:30:18+00:00",
      "thumb": "https://i2.ytimg.com/vi/mkDF4iBrCOQ/hqdefault.jpg",
-     "views": 3
+     "views": 4
     },
     {
      "title": "Jaiden Animations Won $1,000,000! 😱 | MrBeast 50 YouTubers Fight For $1 Million",
      "link": "https://www.youtube.com/shorts/KV6Tr0sG2T0",
      "published": "2026-12-22T08:01:17+00:00",
      "thumb": "https://i4.ytimg.com/vi/KV6Tr0sG2T0/hqdefault.jpg",
-     "views": 156
+     "views": 178
     },
     {
      "title": "\"I'm Always Angry.\" 😱 Hulk Stopped a Leviathan With ONE Punch! | The Avengers",
      "link": "https://www.youtube.com/shorts/D6zVIoLDDeA",
      "published": "2026-12-22T02:37:41+00:00",
      "thumb": "https://i1.ytimg.com/vi/D6zVIoLDDeA/hqdefault.jpg",
-     "views": 141
+     "views": 142
     },
     {
      "title": "YOU ARE NOT MACHINES! 😱 | Chaplin's Greatest Speech (1940)",
      "link": "https://www.youtube.com/shorts/k5_vJDtGGnw",
      "published": "2026-12-21T20:14:46+00:00",
      "thumb": "https://i4.ytimg.com/vi/k5_vJDtGGnw/hqdefault.jpg",
-     "views": 55
+     "views": 71
     },
     {
      "title": "Loki, Thor, Spider-Man Khatam?! Tony Stark Wapas? | Avengers Doomsday",
@@ -52,16 +59,9 @@
      "published": "2026-12-21T14:00:01+00:00",
      "thumb": "https://i1.ytimg.com/vi/p0dE7z3sIFQ/hqdefault.jpg",
      "views": 7
-    },
-    {
-     "title": "What Was the Beast of Gevaudan? 98 Partly Eaten 🔍",
-     "link": "https://www.youtube.com/shorts/bY2FANkLEoU",
-     "published": "2026-12-19T14:00:28+00:00",
-     "thumb": "https://i3.ytimg.com/vi/bY2FANkLEoU/hqdefault.jpg",
-     "views": 4
     }
    ],
-   "fetchedAt": 1798205304912
+   "fetchedAt": 1798291704818
   },
   "UCVWdAu0wzQ_ahxjKa1BPI3Q": {
    "name": "Invisible Empires",
@@ -123,7 +123,7 @@
      "views": 5
     }
    ],
-   "fetchedAt": 1798205305744
+   "fetchedAt": 1798291705812
   },
   "UCofH-WClOiS0hPkilRgKgNg": {
    "name": "Lost Chapters",
@@ -185,24 +185,31 @@
      "views": 162
     }
    ],
-   "fetchedAt": 1798205306687
+   "fetchedAt": 1798291706828
   },
   "UCSP5logpZlbjlj-ROsLoLEA": {
    "name": "Sampoorn Itihas",
    "videos": [
     {
+     "title": "This Airport Is in France — But You Can Exit Into Switzerland",
+     "link": "https://www.youtube.com/shorts/uk8FmJfiGYE",
+     "published": "2026-12-26T00:30:02+00:00",
+     "thumb": "https://i2.ytimg.com/vi/uk8FmJfiGYE/hqdefault.jpg",
+     "views": 21
+    },
+    {
      "title": "8 Indian States Hang by a 22 KM Neck — The Chicken's Neck",
      "link": "https://www.youtube.com/shorts/jzdM4FlkJ7w",
      "published": "2026-12-25T00:30:10+00:00",
      "thumb": "https://i3.ytimg.com/vi/jzdM4FlkJ7w/hqdefault.jpg",
-     "views": 6
+     "views": 16
     },
     {
      "title": "This Country Deleted December 31 — And Enters the New Year First",
      "link": "https://www.youtube.com/shorts/6Wvu7P7xQO0",
      "published": "2026-12-24T00:30:18+00:00",
      "thumb": "https://i3.ytimg.com/vi/6Wvu7P7xQO0/hqdefault.jpg",
-     "views": 11
+     "views": 13
     },
     {
      "title": "This Lighthouse Was Built in the Wrong Country — So They Bent the Border",
@@ -238,16 +245,9 @@
      "published": "2026-12-19T00:30:11+00:00",
      "thumb": "https://i4.ytimg.com/vi/gCQ18sp40Ng/hqdefault.jpg",
      "views": 81
-    },
-    {
-     "title": "India Inside Bangladesh Inside India: The 162 Enclaves",
-     "link": "https://www.youtube.com/shorts/XQBSIaq-QJU",
-     "published": "2026-12-18T00:30:16+00:00",
-     "thumb": "https://i1.ytimg.com/vi/XQBSIaq-QJU/hqdefault.jpg",
-     "views": 95
     }
    ],
-   "fetchedAt": 1798205307628
+   "fetchedAt": 1798291707642
   },
   "UCoUlpDSqRha6LFGOdXy0kqQ": {
    "name": "Apex Depths",
@@ -257,14 +257,14 @@
      "link": "https://www.youtube.com/watch?v=3wpUTjxflkI",
      "published": "2026-12-23T14:30:30+00:00",
      "thumb": "https://i4.ytimg.com/vi/3wpUTjxflkI/hqdefault.jpg",
-     "views": 13
+     "views": 14
     },
     {
      "title": "Why You'd Never Want To Meet A Sand Tiger Shark",
      "link": "https://www.youtube.com/watch?v=B6iqXTOdxho",
      "published": "2026-12-16T14:30:12+00:00",
      "thumb": "https://i3.ytimg.com/vi/B6iqXTOdxho/hqdefault.jpg",
-     "views": 14
+     "views": 15
     },
     {
      "title": "Why You'd Never Want To Meet An Anglerfish",
@@ -278,7 +278,7 @@
      "link": "https://www.youtube.com/watch?v=o-wiDoYO1Zs",
      "published": "2026-12-09T14:30:37+00:00",
      "thumb": "https://i4.ytimg.com/vi/o-wiDoYO1Zs/hqdefault.jpg",
-     "views": 57
+     "views": 58
     },
     {
      "title": "Why You'd Never Want To Meet A Sea Snake",
@@ -309,7 +309,7 @@
      "views": 30
     }
    ],
-   "fetchedAt": 1798205308732
+   "fetchedAt": 1798291708571
   },
   "UCmWqX8VwfWmtlxZIOnSLsLw": {
    "name": "Space Files",
@@ -371,7 +371,7 @@
      "views": 0
     }
    ],
-   "fetchedAt": 1798205309663
+   "fetchedAt": 1798291709418
   },
   "UC47DLUlNUFv2UK2daslvtgw": {
    "name": "Stick & Shadow",
@@ -398,7 +398,7 @@
      "views": 6
     }
    ],
-   "fetchedAt": 1798205310509
+   "fetchedAt": 1798291710316
   },
   "UC64QD7XTKTJV_jEi88h_5MQ": {
    "name": "Wahlly-Gamer",
@@ -436,14 +436,14 @@
      "link": "https://www.youtube.com/shorts/j76SZkw-M9Y",
      "published": "2026-12-19T14:29:06+00:00",
      "thumb": "https://i3.ytimg.com/vi/j76SZkw-M9Y/hqdefault.jpg",
-     "views": 1
+     "views": 2
     },
     {
      "title": "GTA 6 Alligator Attack — Jason Fights a Gator on the Beach! 🐊",
      "link": "https://www.youtube.com/shorts/gTmSZmRmeI0",
      "published": "2026-12-19T01:20:47+00:00",
      "thumb": "https://i4.ytimg.com/vi/gTmSZmRmeI0/hqdefault.jpg",
-     "views": 3495
+     "views": 3510
     },
     {
      "title": "GTA 6 Beach Shop — Jason Buys a Bracelet in Vice City! 🛍️",
@@ -460,7 +460,7 @@
      "views": 2
     }
    ],
-   "fetchedAt": 1798205311338
+   "fetchedAt": 1798291711311
   },
   "UC223qUa4I5EdoCm_pqEHLGA": {
    "name": "Muscle Map",
@@ -470,14 +470,14 @@
      "link": "https://www.youtube.com/shorts/H44NjtDc_-o",
      "published": "2026-12-22T14:15:22+00:00",
      "thumb": "https://i1.ytimg.com/vi/H44NjtDc_-o/hqdefault.jpg",
-     "views": 22
+     "views": 25
     },
     {
      "title": "Day 43/100 — LEG PRESS 💪 | Muscle Map",
      "link": "https://www.youtube.com/shorts/k9q2vM_-SsU",
      "published": "2026-12-22T08:00:36+00:00",
      "thumb": "https://i4.ytimg.com/vi/k9q2vM_-SsU/hqdefault.jpg",
-     "views": 50
+     "views": 49
     },
     {
      "title": "Day 42/100 — HAMMER CURL 💪 | Muscle Map",
@@ -491,7 +491,7 @@
      "link": "https://www.youtube.com/shorts/zVPOBejNI4M",
      "published": "2026-12-19T14:15:01+00:00",
      "thumb": "https://i3.ytimg.com/vi/zVPOBejNI4M/hqdefault.jpg",
-     "views": 1438
+     "views": 1440
     },
     {
      "title": "Day 40/100 — DEAD BUG 💪 | Muscle Map",
@@ -522,7 +522,7 @@
      "views": 248
     }
    ],
-   "fetchedAt": 1798205312253
+   "fetchedAt": 1798291712237
   },
   "UCPNPUvkvuTx7rVVvbJKYLew": {
    "name": "TeeliToonz",
@@ -584,7 +584,7 @@
      "views": 3
     }
    ],
-   "fetchedAt": 1798205313301
+   "fetchedAt": 1798291713106
   }
  }
 }
